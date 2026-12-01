@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaderboard - Supermarket Adventure</title>
+  
+  <!-- Google Fonts: Fredoka & Nunito -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --color-easy: #FF6B00;
+      --color-medium: #2E9B68;
+      --color-hard: #1D4ED8;
+      --color-total: #F59E0B;
+      --color-gold: #F59E0B;
+      --color-silver: #94A3B8;
+      --color-bronze: #D97706;
+      --bg-gradient: linear-gradient(180deg, #E0F2FE 0%, #F0F9FF 40%, #FFFFFF 100%);
+      --card-bg: #FFFFFF;
+      --card-border: #E0E7FF;
+      --text-main: #0F172A;
+      --text-muted: #64748B;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --shadow-hover: 0 12px 30px rgba(15, 23, 42, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Fredoka', 'Nunito', sans-serif;
+      background: var(--bg-gradient);
+      min-height: 100vh;
+      color: var(--text-main);
+      padding: 16px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 860px;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(8px);
+      border-radius: 28px;
+      border: 3px solid #BAE6FD;
+      box-shadow: var(--shadow-md);
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    /* HEADER */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px dashed #BAE6FD;
+    }
+
+    .header-title-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header-icon {
+      font-size: 2.2rem;
+      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
+      animation: bounce 2s infinite ease-in-out;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    .header-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #0369A1;
+      letter-spacing: 0.5px;
+      line-height: 1.2;
+    }
+
+    .header-subtitle {
+      font-size: 0.85rem;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .live-badge {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: #ECFDF5;
+      color: #059669;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 20px;
+      border: 1px solid #A7F3D0;
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      background: #10B981;
+      border-radius: 50%;
+      box-shadow: 0 0 8px #10B981;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+
+    /* STATS & BANNER SECTION */
+    .top-stats-container {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .stats-summary-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .stat-chip {
+      flex: 1;
+      min-width: 140px;
+      background: #FFFFFF;
+      border: 2px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .stat-chip-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+    }
+
+    .stat-chip.avg .stat-chip-icon { background: #FEF3C7; color: #D97706; }
+    .stat-chip.players .stat-chip-icon { background: #E0F2FE; color: #0284C7; }
+
+    .stat-chip-data {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stat-chip-label {
+      font-size: 0.72rem;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    .stat-chip-value {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.2;
+    }
+
+    /* PLAYER COMPARISON BANNER */
+    .player-banner {
+      background: linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 100%);
+      border: 2px solid #FCD34D;
+      border-radius: 18px;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.15);
+      animation: fadeIn 0.4s ease-out;
+    }
+
+    .player-banner.above {
+      background: linear-gradient(135deg, #ECFDF5 0%, #D1FAE5 100%);
+      border-color: #6EE7B7;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.15);
+    }
+
+    .player-banner.below {
+      background: linear-gradient(135deg, #FFF1F2 0%, #FFE4E6 100%);
+      border-color: #FDA4AF;
+      box-shadow: 0 4px 12px rgba(244, 63, 94, 0.15);
+    }
+
+    .player-banner-icon {
+      font-size: 2rem;
+      flex-shrink: 0;
+    }
+
+    .player-banner-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .player-banner-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .player-banner-desc {
+      font-size: 0.85rem;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      color: #334155;
+    }
+
+    /* TABS */
+    .tab-bar {
+      display: flex;
+      gap: 8px;
+      background: #F1F5F9;
+      padding: 6px;
+      border-radius: 18px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .tab-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      flex: 1;
+      min-width: 90px;
+      padding: 10px 14px;
+      border: none;
+      background: transparent;
+      border-radius: 14px;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #64748B;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .tab-btn:hover {
+      color: var(--text-main);
+      background: rgba(255, 255, 255, 0.6);
+    }
+
+    .tab-btn.active[data-tab="all"] {
+      background: var(--color-total);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.35);
+    }
+
+    .tab-btn.active[data-tab="easy"] {
+      background: var(--color-easy);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(255, 107, 0, 0.35);
+    }
+
+    .tab-btn.active[data-tab="medium"] {
+      background: var(--color-medium);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(46, 155, 104, 0.35);
+    }
+
+    .tab-btn.active[data-tab="hard"] {
+      background: var(--color-hard);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(29, 78, 216, 0.35);
+    }
+
+    /* PODIUM SECTION */
+    .podium-container {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 12px;
+      padding: 18px 6px 0 6px;
+      margin-top: 6px;
+    }
+
+    .podium-slot {
+      flex: 1;
+      max-width: 220px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .podium-card {
+      width: 100%;
+      background: #FFFFFF;
+      border-radius: 20px 20px 0 0;
+      border: 3px solid #E2E8F0;
+      border-bottom: none;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 16px 10px 12px 10px;
+      gap: 6px;
+      position: relative;
+      transition: transform 0.25s ease;
+    }
+
+    .podium-slot.rank-1 .podium-card {
+      min-height: 200px;
+      border-color: #FCD34D;
+      background: linear-gradient(180deg, #FEF9C3 0%, #FFFFFF 35%);
+    }
+
+    .podium-slot.rank-2 .podium-card {
+      min-height: 165px;
+      border-color: #CBD5E1;
+      background: linear-gradient(180deg, #F1F5F9 0%, #FFFFFF 35%);
+    }
+
+    .podium-slot.rank-3 .podium-card {
+      min-height: 140px;
+      border-color: #FDBA74;
+      background: linear-gradient(180deg, #FFEDD5 0%, #FFFFFF 35%);
+    }
+
+    .podium-slot.is-me .podium-card {
+      border-color: var(--color-easy) !important;
+      box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.3), var(--shadow-md) !important;
+    }
+
+    .podium-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-top: -34px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      border: 3px solid #FFFFFF;
+    }
+
+    .rank-1 .podium-badge { background: #FEF08A; }
+    .rank-2 .podium-badge { background: #E2E8F0; }
+    .rank-3 .podium-badge { background: #FED7AA; }
+
+    .podium-nickname {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-main);
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      margin-top: 4px;
+    }
+
+    .podium-absen {
+      font-size: 0.72rem;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      color: #64748B;
+      background: #F1F5F9;
+      padding: 2px 8px;
+      border-radius: 10px;
+    }
+
+    .podium-score {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #0369A1;
+      line-height: 1.1;
+      margin-top: 4px;
+    }
+
+    .podium-stars {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #D97706;
+    }
+
+    .podium-base {
+      width: 100%;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      border-radius: 0 0 16px 16px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .rank-1 .podium-base { background: linear-gradient(180deg, #F59E0B 0%, #D97706 100%); }
+    .rank-2 .podium-base { background: linear-gradient(180deg, #94A3B8 0%, #64748B 100%); }
+    .rank-3 .podium-base { background: linear-gradient(180deg, #FB923C 0%, #EA580C 100%); }
+
+    /* LEADERBOARD LIST (RANK 4+) */
+    .list-wrapper {
+      background: #FFFFFF;
+      border: 2px solid #E2E8F0;
+      border-radius: 20px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .list-header {
+      background: #F8FAFC;
+      border-bottom: 2px solid #E2E8F0;
+      padding: 10px 16px;
+      display: grid;
+      grid-template-columns: 55px 1fr 190px 90px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .list-container {
+      max-height: 290px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .list-container::-webkit-scrollbar {
+      width: 6px;
+    }
+    .list-container::-webkit-scrollbar-track {
+      background: #F1F5F9;
+    }
+    .list-container::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 4px;
+    }
+
+    .list-row {
+      display: grid;
+      grid-template-columns: 55px 1fr 190px 90px;
+      align-items: center;
+      padding: 12px 16px;
+      border-bottom: 1px solid #F1F5F9;
+      transition: background 0.15s ease;
+      font-size: 0.88rem;
+    }
+
+    .list-row:last-child {
+      border-bottom: none;
+    }
+
+    .list-row:hover {
+      background: #F8FAFC;
+    }
+
+    .list-row.is-me {
+      background: #FFF7ED !important;
+      border-left: 4px solid var(--color-easy);
+    }
+
+    .col-rank {
+      font-weight: 700;
+      color: #64748B;
+      font-size: 0.95rem;
+    }
+
+    .col-player {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow: hidden;
+    }
+
+    .player-avatar-circle {
+      width: 32px;
+      height: 32px;
+      background: #E0F2FE;
+      color: #0369A1;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.8rem;
+      flex-shrink: 0;
+    }
+
+    .player-name-box {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .player-nickname-text {
+      font-weight: 700;
+      color: var(--text-main);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .player-sub-text {
+      font-size: 0.72rem;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 600;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .me-badge {
+      background: #FFEDD5;
+      color: var(--color-easy);
+      font-size: 0.65rem;
+      font-weight: 800;
+      padding: 1px 6px;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+
+    .col-breakdown {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .mode-pill {
+      font-size: 0.7rem;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      padding: 3px 6px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .mode-pill.easy {
+      background: #FFF7ED;
+      color: var(--color-easy);
+      border: 1px solid #FFEDD5;
+    }
+    .mode-pill.med {
+      background: #ECFDF5;
+      color: var(--color-medium);
+      border: 1px solid #D1FAE5;
+    }
+    .mode-pill.hard {
+      background: #EFF6FF;
+      color: var(--color-hard);
+      border: 1px solid #DBEAFE;
+    }
+
+    .col-score {
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+    }
+
+    .score-number {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #0369A1;
+    }
+
+    .score-stars {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #D97706;
+      display: flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    /* EMPTY & LOADING STATE */
+    .empty-state {
+      padding: 36px 16px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 600;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .empty-icon {
+      font-size: 2.2rem;
+      opacity: 0.6;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 600px) {
+      body {
+        padding: 8px;
+      }
+      .container {
+        padding: 16px 12px;
+        border-radius: 20px;
+      }
+      .header-title {
+        font-size: 1.2rem;
+      }
+      .list-header {
+        grid-template-columns: 45px 1fr 85px;
+      }
+      .list-header .header-breakdown {
+        display: none;
+      }
+      .list-row {
+        grid-template-columns: 45px 1fr 85px;
+      }
+      .col-breakdown {
+        display: none;
+      }
+      .podium-slot {
+        max-width: 110px;
+      }
+      .podium-card {
+        padding: 12px 6px 8px 6px;
+      }
+      .podium-score {
+        font-size: 1.1rem;
+      }
+      .podium-nickname {
+        font-size: 0.8rem;
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header-title-box">
+        <div class="header-icon">🛒</div>
+        <div>
+          <h1 class="header-title">LEADERBOARD KELAS</h1>
+          <p class="header-subtitle">Supermarket Adventure Quiz</p>
+        </div>
+      </div>
+      <div class="live-badge">
+        <span class="live-dot"></span>
+        <span>LIVE UPDATES</span>
+      </div>
+    </header>
+
+    <!-- STATS & COMPARISON BANNER -->
+    <section class="top-stats-container">
+      <div class="stats-summary-bar">
+        <div class="stat-chip avg">
+          <div class="stat-chip-icon">🎯</div>
+          <div class="stat-chip-data">
+            <span class="stat-chip-label">Rata-Rata Kelas</span>
+            <span class="stat-chip-value" id="valClassAvg">0</span>
+          </div>
+        </div>
+        <div class="stat-chip players">
+          <div class="stat-chip-icon">👥</div>
+          <div class="stat-chip-data">
+            <span class="stat-chip-label">Total Pemain</span>
+            <span class="stat-chip-value" id="valTotalPlayers">0</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- DYNAMIC PLAYER BANNER -->
+      <div id="playerBanner" class="player-banner" style="display: none;">
+        <div class="player-banner-icon" id="bannerIcon">⭐</div>
+        <div class="player-banner-content">
+          <div class="player-banner-title" id="bannerGreeting">Halo!</div>
+          <div class="player-banner-desc" id="bannerText">Memuat progres skor kamu...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB FILTER -->
+    <nav class="tab-bar">
+      <button class="tab-btn active" data-tab="all">
+        <span>🏆</span> Semua
+      </button>
+      <button class="tab-btn" data-tab="easy">
+        <span>🥕</span> Easy
+      </button>
+      <button class="tab-btn" data-tab="medium">
+        <span>🥫</span> Medium
+      </button>
+      <button class="tab-btn" data-tab="hard">
+        <span>🥩</span> Hard
+      </button>
+    </nav>
+
+    <!-- PODIUM (JUARA 1, 2, 3) -->
+    <section class="podium-container" id="podiumContainer">
+      <!-- Slot Rank 2 -->
+      <div class="podium-slot rank-2" id="slotRank2">
+        <div class="podium-badge">🥈</div>
+        <div class="podium-card">
+          <span class="podium-absen" id="p2Absen">-</span>
+          <span class="podium-nickname" id="p2Nick">-</span>
+          <span class="podium-score" id="p2Score">0</span>
+          <span class="podium-stars" id="p2Stars">⭐ 0</span>
+        </div>
+        <div class="podium-base">2</div>
+      </div>
+
+      <!-- Slot Rank 1 -->
+      <div class="podium-slot rank-1" id="slotRank1">
+        <div class="podium-badge">👑</div>
+        <div class="podium-card">
+          <span class="podium-absen" id="p1Absen">-</span>
+          <span class="podium-nickname" id="p1Nick">-</span>
+          <span class="podium-score" id="p1Score">0</span>
+          <span class="podium-stars" id="p1Stars">⭐ 0</span>
+        </div>
+        <div class="podium-base">1</div>
+      </div>
+
+      <!-- Slot Rank 3 -->
+      <div class="podium-slot rank-3" id="slotRank3">
+        <div class="podium-badge">🥉</div>
+        <div class="podium-card">
+          <span class="podium-absen" id="p3Absen">-</span>
+          <span class="podium-nickname" id="p3Nick">-</span>
+          <span class="podium-score" id="p3Score">0</span>
+          <span class="podium-stars" id="p3Stars">⭐ 0</span>
+        </div>
+        <div class="podium-base">3</div>
+      </div>
+    </section>
+
+    <!-- RANK 4+ LIST -->
+    <section class="list-wrapper">
+      <div class="list-header">
+        <div>Rank</div>
+        <div>Pemain</div>
+        <div class="header-breakdown">Detail Skor Mode</div>
+        <div style="text-align: right;">Skor</div>
+      </div>
+      <div class="list-container" id="listContainer">
+        <div class="empty-state">
+          <span class="empty-icon">⏳</span>
+          <span>Sedang memuat data peringkat...</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // State Aplikasi
+    let currentTab = 'all';
+    let rawPlayers = [];
+    let serverStats = {
+      classAverage: 0,
+      avgEasy: 0,
+      avgMedium: 0,
+      avgHard: 0,
+      totalPlayers: 0
+    };
+
+    // Ambil nomor absen siswa dari localStorage
+    function getSavedAbsen() {
+      const saved = localStorage.getItem('savedAbsen');
+      return saved ? Number(saved) : null;
+    }
+
+    // Mengambil skor sesuai tab aktif
+    function getPlayerScoreByTab(player, tab) {
+      if (tab === 'easy') return player.easyScore || 0;
+      if (tab === 'medium') return player.mediumScore || 0;
+      if (tab === 'hard') return player.hardScore || 0;
+      return player.totalScore || 0;
+    }
+
+    // Mengurutkan pemain berdasarkan tab aktif
+    function getSortedPlayers(tab) {
+      const list = [...rawPlayers];
+      list.sort((a, b) => {
+        const scoreA = getPlayerScoreByTab(a, tab);
+        const scoreB = getPlayerScoreByTab(b, tab);
+        if (scoreB !== scoreA) {
+          return scoreB - scoreA;
+        }
+        // Jika skor sama di mode spesifik, gunakan totalScore
+        if (tab !== 'all' && (b.totalScore || 0) !== (a.totalScore || 0)) {
+          return (b.totalScore || 0) - (a.totalScore || 0);
+        }
+        // Jika masih sama, urutkan berdasarkan updatedAt lebih awal
+        const dateA = new Date(a.updatedAt || 0).getTime();
+        const dateB = new Date(b.updatedAt || 0).getTime();
+        return dateA - dateB;
+      });
+      return list;
+    }
+
+    // Render Banner Pemain & Perbandingan Rata-Rata Kelas
+    function renderPlayerBanner() {
+      const bannerEl = document.getElementById('playerBanner');
+      const iconEl = document.getElementById('bannerIcon');
+      const greetingEl = document.getElementById('bannerGreeting');
+      const textEl = document.getElementById('bannerText');
+
+      const savedAbsen = getSavedAbsen();
+      if (!savedAbsen || rawPlayers.length === 0) {
+        bannerEl.style.display = 'none';
+        return;
+      }
+
+      const player = rawPlayers.find(p => Number(p.absen) === savedAbsen);
+      if (!player) {
+        bannerEl.style.display = 'none';
+        return;
+      }
+
+      bannerEl.style.display = 'flex';
+      greetingEl.textContent = `Halo, ${player.nickname}! (Absen ${player.absen})`;
+
+      const avg = serverStats.classAverage || 0;
+      let diffPercent = 0;
+      if (avg > 0) {
+        diffPercent = Math.round(((player.totalScore - avg) / avg) * 100);
+      }
+
+      bannerEl.classList.remove('above', 'below');
+
+      if (diffPercent > 0) {
+        bannerEl.classList.add('above');
+        iconEl.textContent = '🚀';
+        textEl.textContent = `Skor kamu ${diffPercent}% lebih tinggi dari rata-rata kelas! Kerja bagus!`;
+      } else if (diffPercent < 0) {
+        bannerEl.classList.add('below');
+        iconEl.textContent = '💪';
+        textEl.textContent = `Skor kamu ${Math.abs(diffPercent)}% di bawah rata-rata kelas. Ayo tingkatkan!`;
+      } else {
+        iconEl.textContent = '🎯';
+        textEl.textContent = `Skor kamu tepat berada di rata-rata kelas (${avg} poin)!`;
+      }
+    }
+
+    // Render Slot Podium
+    function renderPodiumSlot(slotId, rankNum, player, tab, savedAbsen) {
+      const slotEl = document.getElementById(slotId);
+      const absenEl = document.getElementById(`p${rankNum}Absen`);
+      const nickEl = document.getElementById(`p${rankNum}Nick`);
+      const scoreEl = document.getElementById(`p${rankNum}Score`);
+      const starsEl = document.getElementById(`p${rankNum}Stars`);
+
+      if (!player) {
+        slotEl.classList.remove('is-me');
+        absenEl.textContent = '-';
+        nickEl.textContent = 'Belum Ada';
+        scoreEl.textContent = '0';
+        starsEl.textContent = '⭐ 0';
+        return;
+      }
+
+      const isMe = savedAbsen && Number(player.absen) === savedAbsen;
+      if (isMe) {
+        slotEl.classList.add('is-me');
+      } else {
+        slotEl.classList.remove('is-me');
+      }
+
+      absenEl.textContent = `No. ${player.absen}`;
+      nickEl.textContent = player.nickname || `Siswa-${player.absen}`;
+      scoreEl.textContent = getPlayerScoreByTab(player, tab).toLocaleString('id-ID');
+      starsEl.textContent = `⭐ ${player.totalStars || 0}`;
+    }
+
+    // Render Seluruh Halaman (Tanpa Kedip / Preserve Scroll)
+    function renderLeaderboard() {
+      // 1. Update Statistik Global
+      document.getElementById('valClassAvg').textContent = (serverStats.classAverage || 0).toLocaleString('id-ID');
+      document.getElementById('valTotalPlayers').textContent = (serverStats.totalPlayers || 0).toLocaleString('id-ID');
+
+      // 2. Update Banner Siswa
+      renderPlayerBanner();
+
+      // 3. Ambil data terurut berdasarkan tab aktif
+      const sorted = getSortedPlayers(currentTab);
+      const savedAbsen = getSavedAbsen();
+
+      // 4. Render Podium (Top 3)
+      renderPodiumSlot('slotRank1', 1, sorted[0] || null, currentTab, savedAbsen);
+      renderPodiumSlot('slotRank2', 2, sorted[1] || null, currentTab, savedAbsen);
+      renderPodiumSlot('slotRank3', 3, sorted[2] || null, currentTab, savedAbsen);
+
+      // 5. Render Daftar Peringkat 4 ke Bawah
+      const listContainer = document.getElementById('listContainer');
+      const prevScrollTop = listContainer.scrollTop;
+
+      const restPlayers = sorted.slice(3);
+
+      if (restPlayers.length === 0) {
+        if (sorted.length === 0) {
+          listContainer.innerHTML = `
+            <div class="empty-state">
+              <span class="empty-icon">🎮</span>
+              <span>Belum ada pemain yang terdaftar. Ayo jadi yang pertama bermain!</span>
+            </div>
+          `;
+        } else {
+          listContainer.innerHTML = `
+            <div class="empty-state">
+              <span class="empty-icon">✨</span>
+              <span>Semua pemain saat ini berada di posisi podium!</span>
+            </div>
+          `;
+        }
+        return;
+      }
+
+      let html = '';
+      restPlayers.forEach((p, idx) => {
+        const rank = idx + 4;
+        const isMe = savedAbsen && Number(p.absen) === savedAbsen;
+        const currentScore = getPlayerScoreByTab(p, currentTab);
+
+        html += `
+          <div class="list-row ${isMe ? 'is-me' : ''}">
+            <div class="col-rank">#${rank}</div>
+            <div class="col-player">
+              <div class="player-avatar-circle">${p.absen}</div>
+              <div class="player-name-box">
+                <span class="player-nickname-text">
+                  ${p.nickname || 'Siswa-' + p.absen}
+                  ${isMe ? '<span class="me-badge">Kamu</span>' : ''}
+                </span>
+                <span class="player-sub-text">
+                  <span>Absen ${p.absen}</span>
+                  <span>•</span>
+                  <span>Lvl ${p.unlockedLevel > 10 ? 'Finish 🏁' : p.unlockedLevel}</span>
+                </span>
+              </div>
+            </div>
+            <div class="col-breakdown">
+              <span class="mode-pill easy" title="Skor Easy">E: ${p.easyScore || 0}</span>
+              <span class="mode-pill med" title="Skor Medium">M: ${p.mediumScore || 0}</span>
+              <span class="mode-pill hard" title="Skor Hard">H: ${p.hardScore || 0}</span>
+            </div>
+            <div class="col-score">
+              <span class="score-number">${currentScore.toLocaleString('id-ID')}</span>
+              <span class="score-stars">⭐ ${p.totalStars || 0}</span>
+            </div>
+          </div>
+        `;
+      });
+
+      listContainer.innerHTML = html;
+      listContainer.scrollTop = prevScrollTop;
+    }
+
+    // Fetch data dari REST API
+    async function fetchLeaderboard() {
+      try {
+        const res = await fetch('/api/leaderboard');
+        if (!res.ok) throw new Error(`HTTP error ${res.status}`);
+        const result = await res.json();
+
+        if (result.success) {
+          rawPlayers = result.data || [];
+          serverStats = result.stats || serverStats;
+          renderLeaderboard();
+        }
+      } catch (err) {
+        console.warn('Gagal memuat leaderboard:', err.message);
+      }
+    }
+
+    // Inisialisasi Tab Filter
+    function initTabs() {
+      const buttons = document.querySelectorAll('.tab-btn');
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          buttons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentTab = btn.getAttribute('data-tab');
+          renderLeaderboard();
+        });
+      });
+    }
+
+    // Bootstrapping
+    document.addEventListener('DOMContentLoaded', () => {
+      initTabs();
+      fetchLeaderboard();
+
+      // Real-Time Polling setiap 5 detik (5000ms) tanpa refresh halaman
+      setInterval(fetchLeaderboard, 5000);
+    });
+  </script>
+</body>
+</html>

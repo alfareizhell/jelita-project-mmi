@@ -1,0 +1,410 @@
+const path = require('path');
+const dns = require('dns');
+
+// Solusi anti-gagal untuk querySrv ECONNREFUSED MongoDB Atlas pada DNS lokal Windows
+try {
+  dns.setServers(['8.8.8.8', '1.1.1.1']);
+} catch (e) {
+  // Abaikan jika tidak diizinkan di runtime tertentu
+}
+
+require('dotenv').config({ path: path.resolve(__dirname, '../.env') });
+const express = require('express');
+const cors = require('cors');
+const mongoose = require('mongoose');
+
+const app = express();
+
+// ==========================================
+// MIDDLEWARE
+// ==========================================
+app.use(cors({ origin: '*' }));
+app.use(express.json());
+
+// Sajikan file statis dari folder public (game Storyline & leaderboard)
+app.use(express.static(path.join(__dirname, '../public')));
+
+// Redirect root '/' ke halaman game Storyline
+app.get('/', (req, res) => {
+  res.redirect('/game/');
+});
+
+// ==========================================
+// MONGODB GLOBAL CACHED CONNECTION (SERVERLESS READY)
+// ==========================================
+let cached = global.mongoose;
+
+if (!cached) {
+  cached = global.mongoose = { conn: null, promise: null };
+}
+
+async function connectToDatabase() {
+  if (cached.conn) {
+    return cached.conn;
+  }
+
+  if (!cached.promise) {
+    const opts = {
+      bufferCommands: false,
+    };
+
+    const mongoUri = process.env.MONGODB_URI;
+    if (!mongoUri) {
+      throw new Error('Please define the MONGODB_URI environment variable in .env');
+    }
+
+    cached.promise = mongoose.connect(mongoUri, opts).then((mongooseInstance) => {
+      return mongooseInstance;
+    });
+  }
+
+  try {
+    cached.conn = await cached.promise;
+  } catch (error) {
+    cached.promise = null;
+    throw error;
+  }
+
+  return cached.conn;
+}
+
+// Middleware untuk memastikan koneksi database aktif pada setiap request API (/api/*)
+app.use('/api', async (req, res, next) => {
+  try {
+    await connectToDatabase();
+    next();
+  } catch (error) {
+    console.error('Database connection error:', error.message);
+    return res.status(500).json({
+      success: false,
+      message: 'Gagal terhubung ke database MongoDB',
+      error: error.message
+    });
+  }
+});
+
+// ==========================================
+// MONGOOSE SCHEMA & MODEL
+// ==========================================
+const playerSchema = new mongoose.Schema(
+  {
+    absen: {
+      type: Number,
+      required: true,
+      unique: true,
+      index: true
+    },
+    nickname: {
+      type: String,
+      required: true,
+      trim: true
+    },
+    unlockedLevel: {
+      type: Number,
+      default: 1
+    },
+    levelProgress: {
+      type: Map,
+      of: new mongoose.Schema(
+        {
+          score: { type: Number, default: 0 },
+          stars: { type: Number, default: 0 }
+        },
+        { _id: false }
+      ),
+      default: {}
+    },
+    easyScore: {
+      type: Number,
+      default: 0
+    },
+    mediumScore: {
+      type: Number,
+      default: 0
+    },
+    hardScore: {
+      type: Number,
+      default: 0
+    },
+    totalScore: {
+      type: Number,
+      default: 0
+    },
+    totalStars: {
+      type: Number,
+      default: 0
+    }
+  },
+  {
+    timestamps: true,
+    collection: 'players'
+  }
+);
+
+const Player = mongoose.models.Player || mongoose.model('Player', playerSchema);
+
+// ==========================================
+// HELPER: CALCULATE CLASS STATS
+// ==========================================
+async function calculateClassStats(playerTotalScore = 0) {
+  const stats = await Player.aggregate([
+    {
+      $group: {
+        _id: null,
+        avgTotal: { $avg: '$totalScore' }
+      }
+    }
+  ]);
+
+  const classAverage = stats.length > 0 && stats[0].avgTotal !== null
+    ? Math.round(stats[0].avgTotal)
+    : 0;
+
+  let diffPercent = 0;
+  if (classAverage > 0) {
+    diffPercent = Math.round(((playerTotalScore - classAverage) / classAverage) * 100);
+  }
+
+  let comparisonText = 'Skor kamu tepat berada di rata-rata kelas!';
+  if (diffPercent > 0) {
+    comparisonText = `Skor kamu lebih tinggi ${diffPercent}% dari rata-rata kelas!`;
+  } else if (diffPercent < 0) {
+    comparisonText = `Skor kamu ${Math.abs(diffPercent)}% di bawah rata-rata kelas. Ayo tingkatkan!`;
+  }
+
+  return { classAverage, diffPercent, comparisonText };
+}
+
+// ==========================================
+// ENDPOINT 1: POST /api/login
+// ==========================================
+app.post('/api/login', async (req, res) => {
+  try {
+    const { absen, nickname } = req.body;
+    const absenNum = Number(absen);
+
+    if (!absenNum || isNaN(absenNum) || absenNum <= 0) {
+      return res.status(400).json({
+        success: false,
+        message: 'Nomor absen harus berupa angka lebih dari 0'
+      });
+    }
+
+    let player = await Player.findOne({ absen: absenNum });
+    const trimmedNickname = typeof nickname === 'string' ? nickname.trim() : '';
+
+    if (!player) {
+      player = new Player({
+        absen: absenNum,
+        nickname: trimmedNickname || `Siswa-${absenNum}`,
+        unlockedLevel: 1,
+        levelProgress: {},
+        easyScore: 0,
+        mediumScore: 0,
+        hardScore: 0,
+        totalScore: 0,
+        totalStars: 0
+      });
+      await player.save();
+    } else if (trimmedNickname && trimmedNickname !== player.nickname) {
+      player.nickname = trimmedNickname;
+      await player.save();
+    }
+
+    const classStats = await calculateClassStats(player.totalScore);
+
+    return res.status(200).json({
+      success: true,
+      data: {
+        absen: player.absen,
+        nickname: player.nickname,
+        unlockedLevel: player.unlockedLevel,
+        easyScore: player.easyScore,
+        mediumScore: player.mediumScore,
+        hardScore: player.hardScore,
+        totalScore: player.totalScore,
+        totalStars: player.totalStars,
+        classAverage: classStats.classAverage,
+        diffPercent: classStats.diffPercent,
+        comparisonText: classStats.comparisonText
+      }
+    });
+  } catch (error) {
+    console.error('Error on POST /api/login:', error);
+    return res.status(500).json({
+      success: false,
+      message: 'Terjadi kesalahan pada server',
+      error: error.message
+    });
+  }
+});
+
+// ==========================================
+// ENDPOINT 2: POST /api/save
+// ==========================================
+app.post('/api/save', async (req, res) => {
+  try {
+    const { absen, level, score, stars } = req.body;
+    const absenNum = Number(absen);
+    const levelNum = Number(level);
+    const scoreNum = Number(score) || 0;
+    const starsNum = Number(stars) || 0;
+
+    if (!absenNum || isNaN(absenNum) || absenNum <= 0) {
+      return res.status(400).json({
+        success: false,
+        message: 'Nomor absen harus berupa angka lebih dari 0'
+      });
+    }
+
+    if (!levelNum || isNaN(levelNum) || levelNum < 1 || levelNum > 10) {
+      return res.status(400).json({
+        success: false,
+        message: 'Level harus berupa angka antara 1 sampai 10'
+      });
+    }
+
+    const player = await Player.findOne({ absen: absenNum });
+    if (!player) {
+      return res.status(404).json({
+        success: false,
+        message: 'Pemain tidak ditemukan'
+      });
+    }
+
+    // Pastikan levelProgress terinisialisasi
+    if (!player.levelProgress) {
+      player.levelProgress = new Map();
+    }
+
+    // Logika Anti-Farming: Simpan skor dan bintang tertinggi
+    const levelKey = String(levelNum);
+    const currentProgress = player.levelProgress.get(levelKey);
+    const bestScore = currentProgress ? Math.max(Number(currentProgress.score) || 0, scoreNum) : scoreNum;
+    const bestStars = currentProgress ? Math.max(Number(currentProgress.stars) || 0, starsNum) : starsNum;
+
+    player.levelProgress.set(levelKey, { score: bestScore, stars: bestStars });
+
+    // Hitung Ulang Skor Mode & Total
+    let easyScore = 0;
+    let mediumScore = 0;
+    let hardScore = 0;
+    let totalStars = 0;
+
+    for (const [lvl, val] of player.levelProgress.entries()) {
+      const l = Number(lvl);
+      const s = Number(val.score) || 0;
+      const st = Number(val.stars) || 0;
+
+      if (l >= 1 && l <= 5) {
+        easyScore += s;
+      } else if (l >= 6 && l <= 8) {
+        mediumScore += s;
+      } else if (l >= 9 && l <= 10) {
+        hardScore += s;
+      }
+      totalStars += st;
+    }
+
+    player.easyScore = easyScore;
+    player.mediumScore = mediumScore;
+    player.hardScore = hardScore;
+    player.totalStars = totalStars;
+    player.totalScore = easyScore + mediumScore + hardScore;
+
+    // Logika Unlock Level
+    if (levelNum >= player.unlockedLevel && player.unlockedLevel <= 10) {
+      player.unlockedLevel = levelNum + 1;
+    }
+
+    await player.save();
+
+    const classStats = await calculateClassStats(player.totalScore);
+
+    return res.status(200).json({
+      success: true,
+      data: {
+        absen: player.absen,
+        nickname: player.nickname,
+        unlockedLevel: player.unlockedLevel,
+        levelProgress: Object.fromEntries(player.levelProgress),
+        easyScore: player.easyScore,
+        mediumScore: player.mediumScore,
+        hardScore: player.hardScore,
+        totalScore: player.totalScore,
+        totalStars: player.totalStars,
+        classAverage: classStats.classAverage,
+        diffPercent: classStats.diffPercent,
+        comparisonText: classStats.comparisonText
+      }
+    });
+  } catch (error) {
+    console.error('Error on POST /api/save:', error);
+    return res.status(500).json({
+      success: false,
+      message: 'Terjadi kesalahan pada server',
+      error: error.message
+    });
+  }
+});
+
+// ==========================================
+// ENDPOINT 3: GET /api/leaderboard
+// ==========================================
+app.get('/api/leaderboard', async (req, res) => {
+  try {
+    const players = await Player.find({})
+      .sort({ totalScore: -1, updatedAt: 1 })
+      .select('absen nickname unlockedLevel easyScore mediumScore hardScore totalScore totalStars updatedAt createdAt')
+      .lean();
+
+    const totalPlayers = players.length;
+    let classAverage = 0;
+    let avgEasy = 0;
+    let avgMedium = 0;
+    let avgHard = 0;
+
+    if (totalPlayers > 0) {
+      const sumTotal = players.reduce((sum, p) => sum + (p.totalScore || 0), 0);
+      const sumEasy = players.reduce((sum, p) => sum + (p.easyScore || 0), 0);
+      const sumMedium = players.reduce((sum, p) => sum + (p.mediumScore || 0), 0);
+      const sumHard = players.reduce((sum, p) => sum + (p.hardScore || 0), 0);
+
+      classAverage = Math.round(sumTotal / totalPlayers);
+      avgEasy = Math.round(sumEasy / totalPlayers);
+      avgMedium = Math.round(sumMedium / totalPlayers);
+      avgHard = Math.round(sumHard / totalPlayers);
+    }
+
+    return res.status(200).json({
+      success: true,
+      stats: {
+        classAverage,
+        avgEasy,
+        avgMedium,
+        avgHard,
+        totalPlayers
+      },
+      data: players
+    });
+  } catch (error) {
+    console.error('Error on GET /api/leaderboard:', error);
+    return res.status(500).json({
+      success: false,
+      message: 'Terjadi kesalahan pada server',
+      error: error.message
+    });
+  }
+});
+
+// ==========================================
+// EXPORTS & LOCAL SERVER LISTENER
+// ==========================================
+module.exports = app;
+
+if (process.env.NODE_ENV !== 'production' && require.main === module) {
+  const PORT = process.env.PORT || 3000;
+  app.listen(PORT, () => {
+    console.log(`Server running locally on http://localhost:${PORT}`);
+  });
+}
