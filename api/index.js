@@ -2,10 +2,12 @@ const path = require('path');
 const dns = require('dns');
 
 // Solusi anti-gagal untuk querySrv ECONNREFUSED MongoDB Atlas pada DNS lokal Windows
-try {
-  dns.setServers(['8.8.8.8', '1.1.1.1']);
-} catch (e) {
-  // Abaikan jika tidak diizinkan di runtime tertentu
+if (process.platform === 'win32' && !process.env.VERCEL) {
+  try {
+    dns.setServers(['8.8.8.8', '1.1.1.1']);
+  } catch (e) {
+    // Abaikan jika tidak diizinkan di runtime tertentu
+  }
 }
 
 require('dotenv').config({ path: path.resolve(__dirname, '../.env') });
@@ -20,6 +22,17 @@ const app = express();
 // ==========================================
 app.use(cors({ origin: '*' }));
 app.use(express.json());
+
+// Normalisasi multiple slashes pada path URL (mis. //api/login -> /api/login)
+app.use((req, res, next) => {
+  const qIndex = req.url.indexOf('?');
+  const pathname = qIndex >= 0 ? req.url.slice(0, qIndex) : req.url;
+  if (pathname.includes('//')) {
+    const query = qIndex >= 0 ? req.url.slice(qIndex) : '';
+    req.url = pathname.replace(/\/{2,}/g, '/') + query;
+  }
+  next();
+});
 
 // Sajikan file statis dari folder public (game Storyline & leaderboard)
 app.use(express.static(path.join(__dirname, '../public')));

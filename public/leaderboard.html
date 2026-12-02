@@ -1003,10 +1003,24 @@
       listContainer.scrollTop = prevScrollTop;
     }
 
+    // Deteksi host API otomatis (localhost vs jelita.alfareizhel.my.id)
+    const API_BASE_URL = (function () {
+      const host = window.location.hostname;
+      if (host === 'localhost' || host === '127.0.0.1') {
+        return window.location.port === '3000'
+          ? window.location.origin
+          : 'http://localhost:3000';
+      }
+      if (host === 'jelita.alfareizhel.my.id' || host.endsWith('.vercel.app')) {
+        return window.location.origin;
+      }
+      return 'https://jelita.alfareizhel.my.id';
+    })();
+
     // Fetch data dari REST API
     async function fetchLeaderboard() {
       try {
-        const res = await fetch('/api/leaderboard');
+        const res = await fetch(`${API_BASE_URL}/api/leaderboard`);
         if (!res.ok) throw new Error(`HTTP error ${res.status}`);
         const result = await res.json();
 

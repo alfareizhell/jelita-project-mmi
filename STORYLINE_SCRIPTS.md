@@ -1,6 +1,10 @@
 # Panduan Integrasi JavaScript: Articulate Storyline 3.20 ke Backend REST API
 
 Dokumen ini berisi snippet JavaScript murni untuk dipasang pada trigger **Execute JavaScript** di Articulate Storyline 3.20.
+Seluruh script sudah dilengkapi **deteksi host otomatis**:
+- Jika dibuka di `localhost` / `127.0.0.1` -> otomatis mengarah ke `http://localhost:3000` (atau origin localhost port 3000).
+- Jika dibuka di `https://jelita.alfareizhel.my.id` (atau preview `*.vercel.app`) -> otomatis memakai origin tersebut.
+- Jika dibuka dari lokasi lain (mis. `file://` atau LMS) -> otomatis fallback ke host utama `https://jelita.alfareizhel.my.id`.
 
 ---
 
@@ -53,8 +57,19 @@ Untuk menampilkan nilai variabel secara dinamis di slide Storyline, cukup sisipk
 - **On this slide:** `Slide Login`
 
 ```javascript
-// GANTI DENGAN URL DEPLOYMENT VERCEL ANDA
-const API_BASE_URL = "https://GANTI-DENGAN-DOMAIN-VERCEL.vercel.app";
+// Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
+const API_BASE_URL = (function () {
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return window.location.port === "3000"
+      ? window.location.origin
+      : "http://localhost:3000";
+  }
+  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
+    return window.location.origin;
+  }
+  return "https://jelita.alfareizhel.my.id";
+})();
 
 (async function () {
   const player = GetPlayer();
@@ -84,7 +99,7 @@ const API_BASE_URL = "https://GANTI-DENGAN-DOMAIN-VERCEL.vercel.app";
         })
       });
 
-      if (!response.ok) throw new Error("Gagal mengambil data dari server");
+      if (!response.ok) throw new Error("Gagal mengambil data dari server (HTTP " + response.status + ")");
 
       const result = await response.json();
       if (result.success && result.data) {
@@ -121,8 +136,19 @@ const API_BASE_URL = "https://GANTI-DENGAN-DOMAIN-VERCEL.vercel.app";
 - *Tips Desain:* Tambahkan trigger Storyline kedua: `Jump to slide Menu Utama when StatusSinkron changes (if StatusSinkron == 1)`.
 
 ```javascript
-// GANTI DENGAN URL DEPLOYMENT VERCEL ANDA
-const API_BASE_URL = "https://GANTI-DENGAN-DOMAIN-VERCEL.vercel.app";
+// Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
+const API_BASE_URL = (function () {
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return window.location.port === "3000"
+      ? window.location.origin
+      : "http://localhost:3000";
+  }
+  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
+    return window.location.origin;
+  }
+  return "https://jelita.alfareizhel.my.id";
+})();
 
 (async function () {
   const player = GetPlayer();
@@ -157,8 +183,12 @@ const API_BASE_URL = "https://GANTI-DENGAN-DOMAIN-VERCEL.vercel.app";
     });
 
     if (!response.ok) {
-      const errRes = await response.json();
-      throw new Error(errRes.message || "Gagal masuk ke server");
+      let errMsg = "Gagal masuk ke server (HTTP " + response.status + ")";
+      try {
+        const errRes = await response.json();
+        if (errRes && errRes.message) errMsg = errRes.message;
+      } catch (_) {}
+      throw new Error(errMsg);
     }
 
     const result = await response.json();
@@ -204,8 +234,19 @@ const API_BASE_URL = "https://GANTI-DENGAN-DOMAIN-VERCEL.vercel.app";
 - **On this layer:** `Layer Pop-up Selesai Level / Feedback Benar`
 
 ```javascript
-// GANTI DENGAN URL DEPLOYMENT VERCEL ANDA
-const API_BASE_URL = "https://GANTI-DENGAN-DOMAIN-VERCEL.vercel.app";
+// Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
+const API_BASE_URL = (function () {
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return window.location.port === "3000"
+      ? window.location.origin
+      : "http://localhost:3000";
+  }
+  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
+    return window.location.origin;
+  }
+  return "https://jelita.alfareizhel.my.id";
+})();
 
 (async function () {
   const player = GetPlayer();
@@ -242,8 +283,12 @@ const API_BASE_URL = "https://GANTI-DENGAN-DOMAIN-VERCEL.vercel.app";
     });
 
     if (!response.ok) {
-      const errData = await response.json();
-      throw new Error(errData.message || "Gagal menyimpan skor level");
+      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
+      try {
+        const errData = await response.json();
+        if (errData && errData.message) errMsg = errData.message;
+      } catch (_) {}
+      throw new Error(errMsg);
     }
 
     const result = await response.json();
@@ -279,7 +324,8 @@ const API_BASE_URL = "https://GANTI-DENGAN-DOMAIN-VERCEL.vercel.app";
 1. Pada slide Storyline di mana Leaderboard ingin ditampilkan, pilih menu **Insert** > **Web Object**.
 2. Masukkan alamat URL Web Object:
    ```text
-   https://GANTI-DENGAN-DOMAIN-VERCEL.vercel.app/leaderboard.html
+   https://jelita.alfareizhel.my.id/leaderboard.html
    ```
+   *(Catatan: Jika ingin mengetes lokal sebelum deploy, bisa arahkan sementara ke `http://localhost:3000/leaderboard.html` atau gunakan path relatif `/leaderboard.html` jika di-host di domain yang sama).*
 3. Pilih opsi **Display in slide** agar halaman leaderboard tampil menyatu di dalam canvas slide game.
 4. Karena halaman leaderboard membaca `savedAbsen` dari `localStorage`, data skor dan nama siswa akan otomatis tersorot (highlight) di podium atau tabel daftar ranking secara real-time!
