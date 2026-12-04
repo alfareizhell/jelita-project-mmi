@@ -1,6 +1,7 @@
-# Panduan Integrasi JavaScript: Articulate Storyline 3.20 ke Backend REST API
+# Panduan Integrasi JavaScript (Bintang Per Level 1–10): Articulate Storyline 3.20
 
-Dokumen ini berisi snippet JavaScript murni untuk dipasang pada trigger **Execute JavaScript** di Articulate Storyline 3.20.
+Dokumen ini adalah panduan untuk backend [`api/indexnew.js`](api/indexnew.js) yang dirancang khusus dan efektif untuk **menampilkan perolehan bintang (1–3) pada level yang sudah terlewati (Level 1 hingga Level 10)** di peta Storyline, tanpa mengubah rancangan awal (`api/index.js` dan `STORYLINE_SCRIPTS.md`).
+
 Seluruh script sudah dilengkapi **deteksi host otomatis**:
 - Jika dibuka di `localhost` / `127.0.0.1` -> otomatis mengarah ke `http://localhost:3000` (atau origin localhost port 3000).
 - Jika dibuka di `https://jelita.alfareizhel.my.id` (atau preview `*.vercel.app`) -> otomatis memakai origin tersebut.
@@ -8,44 +9,68 @@ Seluruh script sudah dilengkapi **deteksi host otomatis**:
 
 ---
 
+## 🗄️ Cara Kerja Sistem Bintang di `api/indexnew.js`
+
+1. **Penyimpanan di MongoDB (`players`):**
+   - Menyimpan field `level1Stars` s.d `level10Stars` (`Number`, default `0`) yang otomatis tersinkronisasi dengan `levelProgress` (`{ score, stars }`).
+   - Tetap menjaga logika **anti-farming**: jika siswa mengulang level yang sudah dilewati, bintang & skor yang disimpan hanya diambil nilai tertingginya.
+2. **Hanya untuk Level yang Telah Terlewati:**
+   - Server dan script Storyline otomatis mengirim/mengisi nilai bintang (`1`, `2`, atau `3`) **hanya untuk level yang sudah terlewati** (`level < unlockedLevel`).
+   - Level yang belum terlewati akan bernilai `0`, sehingga ikon bintang pada peta tetap tersembunyi/kosong sampai siswa menamatkan level tersebut.
+3. **Kompatibel dengan Data Lama:**
+   - Pemain yang datanya sudah tersimpan lewat `api/index.js` sebelumnya akan otomatis di-sinkronkan `level1Stars`–`level10Stars`-nya dari `levelProgress` saat login berikutnya.
+
+---
+
 ## 📋 Daftar Variabel Storyline
 
-Pastikan Anda telah membuat variabel-variabel berikut di Storyline (**Project Variables**):
+Pastikan Anda membuat variabel berikut di Storyline (**Project Variables**):
 
+### A. Variabel Utama (Rancangan Awal)
 | Nama Variabel | Tipe Data | Nilai Awal | Keterangan |
 | :--- | :--- | :--- | :--- |
 | `InputAbsen` | Number | `0` | Nilai dari Numeric Entry di slide Login |
 | `InputNama` | Text | `""` | Nilai dari Text Entry di slide Login |
-| `LevelTertinggi` | Number | `1` | Pembuka gembok level 1–10 di peta petualangan |
+| `LevelTertinggi` | Number | `1` | Pembuka gembok level 1–10 (`11` = semua tamat) |
 | `LevelAktif` | Number | `1` | Level yang sedang dimainkan saat ini (1 s.d 10) |
 | `SkorLevelIni` | Number | `0` | Skor yang diperoleh di akhir level saat ini |
-| `BintangLevelIni` | Number | `0` | Jumlah bintang (1–3) di akhir level saat ini |
-| `SkorEasy` | Number | `0` | Akumulasi skor khusus Mode Easy (Level 1–5) |
-| `SkorMedium` | Number | `0` | Akumulasi skor khusus Mode Medium (Level 6–8) |
-| `SkorHard` | Number | `0` | Akumulasi skor khusus Mode Hard (Level 9–10) |
-| `TotalSkorGlobal` | Number | `0` | Penjumlahan skor keseluruhan (Easy + Med + Hard) |
-| `TotalBintangGlobal` | Number | `0` | Total bintang yang dikumpulkan siswa |
-| `RataRataKelas` | Number | `0` | Rata-rata total skor seluruh siswa di database |
+| `BintangLevelIni` | Number | `0` | Bintang (`1`/`2`/`3`) yang diperoleh di akhir level saat ini |
+| `SkorEasy` | Number | `0` | Akumulasi skor Mode Easy (Level 1–5) |
+| `SkorMedium` | Number | `0` | Akumulasi skor Mode Medium (Level 6–8) |
+| `SkorHard` | Number | `0` | Akumulasi skor Mode Hard (Level 9–10) |
+| `TotalSkorGlobal` | Number | `0` | Penjumlahan skor keseluruhan |
+| `TotalBintangGlobal` | Number | `0` | Total bintang keseluruhan |
+| `RataRataKelas` | Number | `0` | Rata-rata total skor seluruh siswa |
 | `PersenBanding` | Number | `0` | Selisih persentase skor siswa vs rata-rata kelas |
 | `TeksPerbandingan` | Text | `""` | Kalimat perbandingan siap tampil |
 | `StatusSinkron` | Number | `0` | Indikator API: `0` = Loading, `1` = Sukses, `2` = Gagal |
 
+### B. Variabel Bintang Per Level (Level 1–10)
+| Nama Variabel | Tipe Data | Nilai Awal | Keterangan |
+| :--- | :--- | :--- | :--- |
+| `BintangLevel1` | Number | `0` | Bintang Level 1 (`0` = belum lewat, `1`/`2`/`3` = sudah lewat) |
+| `BintangLevel2` | Number | `0` | Bintang Level 2 (`0`–`3`) |
+| `BintangLevel3` | Number | `0` | Bintang Level 3 (`0`–`3`) |
+| `BintangLevel4` | Number | `0` | Bintang Level 4 (`0`–`3`) |
+| `BintangLevel5` | Number | `0` | Bintang Level 5 (`0`–`3`) |
+| `BintangLevel6` | Number | `0` | Bintang Level 6 (`0`–`3`) |
+| `BintangLevel7` | Number | `0` | Bintang Level 7 (`0`–`3`) |
+| `BintangLevel8` | Number | `0` | Bintang Level 8 (`0`–`3`) |
+| `BintangLevel9` | Number | `0` | Bintang Level 9 (`0`–`3`) |
+| `BintangLevel10` | Number | `0` | Bintang Level 10 (`0`–`3`) |
+
 ---
 
-## 🏷️ Cara Menampilkan Variabel di Text Box Storyline
+## ⭐ Cara Menampilkan Bintang di Peta Level Storyline
 
-Untuk menampilkan nilai variabel secara dinamis di slide Storyline, cukup sisipkan nama variabel diapit tanda persen (`%...%`) di dalam Text Box:
+Pada slide **Peta / Pilih Level** di Storyline, cukup atur **States** pada objek gambar bintang di setiap level (misal `BadgeBintangLv1` dengan state: `Hidden` / `Normal`, `1Bintang`, `2Bintang`, `3Bintang`), lalu tambahkan trigger **When timeline starts on this slide**:
+- `Change state of BadgeBintangLv1 to "1Bintang" if BintangLevel1 == 1`
+- `Change state of BadgeBintangLv1 to "2Bintang" if BintangLevel1 == 2`
+- `Change state of BadgeBintangLv1 to "3Bintang" if BintangLevel1 == 3`
+*(Jika `BintangLevel1 == 0`, state tetap `Hidden` / kosong — sehingga bintang otomatis hanya tampil pada level yang sudah terlewati!)*
 
-| Teks di Text Box Storyline | Tampilan ke Siswa (Contoh) | Keterangan |
-| :--- | :--- | :--- |
-| `%InputNama% (Absen %InputAbsen%)` | `Budi Santoso (Absen 12)` | Nama & absen siswa |
-| `%TeksPerbandingan%` | `Skor kamu lebih tinggi 25% dari rata-rata kelas!` | Kalimat perbandingan dinamis |
-| `%TotalSkorGlobal% Poin` | `1450 Poin` | Akumulasi skor keseluruhan |
-| `%RataRataKelas% Poin` | `1160 Poin` | Nilai rata-rata kelas |
-| `%SkorEasy%` | `500` | Skor total Mode Easy (Lvl 1–5) |
-| `%SkorMedium%` | `450` | Skor total Mode Medium (Lvl 6–8) |
-| `%SkorHard%` | `500` | Skor total Mode Hard (Lvl 9–10) |
-| `%TotalBintangGlobal% ⭐` | `28 ⭐` | Total perolehan bintang |
+Untuk menampilkan nilai teks di Text Box lain, tetap gunakan `%...%` seperti biasa:
+`%InputNama%`, `%TotalSkorGlobal%`, `%TotalBintangGlobal%`, `%SkorEasy%`, `%SkorMedium%`, `%SkorHard%`, `%TeksPerbandingan%`.
 
 ---
 
@@ -75,18 +100,15 @@ const API_BASE_URL = (function () {
   const player = GetPlayer();
   if (!player) return;
 
-  // 1. Baca data login terakhir dari localStorage
   const savedAbsen = localStorage.getItem("savedAbsen");
   const savedNama = localStorage.getItem("savedNama");
 
   if (savedAbsen && Number(savedAbsen) > 0) {
-    // Isi kotak input di slide agar siswa tidak perlu mengetik ulang
     player.SetVar("InputAbsen", Number(savedAbsen));
     if (savedNama) {
       player.SetVar("InputNama", savedNama);
     }
 
-    // 2. Sinkronkan progres terbaru dari server di background
     try {
       player.SetVar("StatusSinkron", 0); // 0 = Loading
 
@@ -104,8 +126,10 @@ const API_BASE_URL = (function () {
       const result = await response.json();
       if (result.success && result.data) {
         const d = result.data;
+        const unlocked = d.unlockedLevel || 1;
+
         player.SetVar("InputNama", d.nickname || savedNama || "");
-        player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
+        player.SetVar("LevelTertinggi", unlocked);
         player.SetVar("SkorEasy", d.easyScore || 0);
         player.SetVar("SkorMedium", d.mediumScore || 0);
         player.SetVar("SkorHard", d.hardScore || 0);
@@ -114,6 +138,12 @@ const API_BASE_URL = (function () {
         player.SetVar("RataRataKelas", d.classAverage || 0);
         player.SetVar("PersenBanding", d.diffPercent || 0);
         player.SetVar("TeksPerbandingan", d.comparisonText || "");
+
+        // Isi bintang hanya untuk level yang telah terlewati (lvl < unlockedLevel)
+        for (let lvl = 1; lvl <= 10; lvl++) {
+          const stars = lvl < unlocked ? (d["level" + lvl + "Stars"] || 0) : 0;
+          player.SetVar("BintangLevel" + lvl, stars);
+        }
 
         player.SetVar("StatusSinkron", 1); // 1 = Sukses
       }
@@ -158,7 +188,6 @@ const API_BASE_URL = (function () {
   let nama = player.GetVar("InputNama");
   if (typeof nama === "string") nama = nama.trim();
 
-  // Validasi Input Siswa
   if (!absen || isNaN(absen) || absen <= 0) {
     alert("Silakan masukkan Nomor Absen yang valid (angka > 0)!");
     player.SetVar("StatusSinkron", 2);
@@ -194,15 +223,14 @@ const API_BASE_URL = (function () {
     const result = await response.json();
     if (result.success && result.data) {
       const d = result.data;
+      const unlocked = d.unlockedLevel || 1;
 
-      // Simpan session siswa ke localStorage browser
       localStorage.setItem("savedAbsen", String(d.absen));
       localStorage.setItem("savedNama", d.nickname || nama);
 
-      // Perbarui seluruh variabel Storyline
       player.SetVar("InputAbsen", d.absen);
       player.SetVar("InputNama", d.nickname || nama);
-      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
+      player.SetVar("LevelTertinggi", unlocked);
       player.SetVar("SkorEasy", d.easyScore || 0);
       player.SetVar("SkorMedium", d.mediumScore || 0);
       player.SetVar("SkorHard", d.hardScore || 0);
@@ -211,6 +239,12 @@ const API_BASE_URL = (function () {
       player.SetVar("RataRataKelas", d.classAverage || 0);
       player.SetVar("PersenBanding", d.diffPercent || 0);
       player.SetVar("TeksPerbandingan", d.comparisonText || "");
+
+      // Isi bintang hanya untuk level yang telah terlewati (lvl < unlockedLevel)
+      for (let lvl = 1; lvl <= 10; lvl++) {
+        const stars = lvl < unlocked ? (d["level" + lvl + "Stars"] || 0) : 0;
+        player.SetVar("BintangLevel" + lvl, stars);
+      }
 
       player.SetVar("StatusSinkron", 1); // 1 = Sukses
     } else {
@@ -232,6 +266,7 @@ const API_BASE_URL = (function () {
 - **Action:** `Execute JavaScript`
 - **When:** `Timeline starts`
 - **On this layer:** `Layer Pop-up Selesai Level / Feedback Benar`
+- Pastikan `LevelAktif` (`1`–`10`), `SkorLevelIni`, dan `BintangLevelIni` (`1`/`2`/`3`) sudah terisi sebelum trigger ini dijalankan.
 
 ```javascript
 // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
@@ -252,7 +287,6 @@ const API_BASE_URL = (function () {
   const player = GetPlayer();
   if (!player) return;
 
-  // Ambil nomor absen dari Storyline atau fallback ke localStorage
   let absen = Number(player.GetVar("InputAbsen"));
   if (!absen || isNaN(absen) || absen <= 0) {
     const saved = localStorage.getItem("savedAbsen");
@@ -294,9 +328,9 @@ const API_BASE_URL = (function () {
     const result = await response.json();
     if (result.success && result.data) {
       const d = result.data;
+      const unlocked = d.unlockedLevel || 1;
 
-      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
-      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
+      player.SetVar("LevelTertinggi", unlocked);
       player.SetVar("SkorEasy", d.easyScore || 0);
       player.SetVar("SkorMedium", d.mediumScore || 0);
       player.SetVar("SkorHard", d.hardScore || 0);
@@ -305,6 +339,12 @@ const API_BASE_URL = (function () {
       player.SetVar("RataRataKelas", d.classAverage || 0);
       player.SetVar("PersenBanding", d.diffPercent || 0);
       player.SetVar("TeksPerbandingan", d.comparisonText || "");
+
+      // Perbarui bintang untuk level yang telah terlewati (lvl < unlockedLevel)
+      for (let lvl = 1; lvl <= 10; lvl++) {
+        const stars = lvl < unlocked ? (d["level" + lvl + "Stars"] || 0) : 0;
+        player.SetVar("BintangLevel" + lvl, stars);
+      }
 
       player.SetVar("StatusSinkron", 1); // 1 = Sukses
     } else {
@@ -319,13 +359,12 @@ const API_BASE_URL = (function () {
 
 ---
 
-## 🌐 Cara Menyematkan Halaman Leaderboard ke Storyline
+## ⚙️ Cara Menjalankan & Mengaktifkan `api/indexnew.js`
 
-1. Pada slide Storyline di mana Leaderboard ingin ditampilkan, pilih menu **Insert** > **Web Object**.
-2. Masukkan alamat URL Web Object:
-   ```text
-   https://jelita.alfareizhel.my.id/leaderboard.html
+Karena rancangan awal (`api/index.js`) tetap dipertahankan:
+1. **Uji Coba Lokal:**
+   ```bash
+   node api/indexnew.js
    ```
-   *(Catatan: Jika ingin mengetes lokal sebelum deploy, bisa arahkan sementara ke `http://localhost:3000/leaderboard.html` atau gunakan path relatif `/leaderboard.html` jika di-host di domain yang sama).*
-3. Pilih opsi **Display in slide** agar halaman leaderboard tampil menyatu di dalam canvas slide game.
-4. Karena halaman leaderboard membaca `savedAbsen` dari `localStorage`, data skor dan nama siswa akan otomatis tersorot (highlight) di podium atau tabel daftar ranking secara real-time!
+2. **Mengaktifkan di Vercel:**
+   Ubah tujuan rewrite di `vercel.json` dari `"/api/index.js"` menjadi `"/api/indexnew.js"` saat Anda siap menggunakan sistem bintang per level ini di production.

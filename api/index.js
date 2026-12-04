@@ -16,6 +16,7 @@ const cors = require('cors');
 const mongoose = require('mongoose');
 
 const app = express();
+const LEVEL_NUMS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 
 // ==========================================
 // MIDDLEWARE
@@ -99,6 +100,14 @@ app.use('/api', async (req, res, next) => {
 // ==========================================
 // MONGOOSE SCHEMA & MODEL
 // ==========================================
+const levelStarsSchemaFields = {};
+for (const lvl of LEVEL_NUMS) {
+  levelStarsSchemaFields[`level${lvl}Stars`] = {
+    type: Number,
+    default: 0
+  };
+}
+
 const playerSchema = new mongoose.Schema(
   {
     absen: {
@@ -127,6 +136,7 @@ const playerSchema = new mongoose.Schema(
       ),
       default: {}
     },
+    ...levelStarsSchemaFields,
     easyScore: {
       type: Number,
       default: 0
@@ -155,6 +165,102 @@ const playerSchema = new mongoose.Schema(
 );
 
 const Player = mongoose.models.Player || mongoose.model('Player', playerSchema);
+
+// ==========================================
+// HELPER: SINKRONISASI BINTANG LEVEL 1-10 & REKALKULASI SKOR
+// ==========================================
+function syncAndRecalculatePlayer(player) {
+  if (!player.levelProgress) {
+    player.levelProgress = new Map();
+  }
+
+  let easyScore = 0;
+  let mediumScore = 0;
+  let hardScore = 0;
+  let totalStars = 0;
+
+  for (const lvl of LEVEL_NUMS) {
+    const key = String(lvl);
+    const prog = player.levelProgress.get(key);
+    const progScore = prog ? Number(prog.score) || 0 : 0;
+    const progStars = prog ? Number(prog.stars) || 0 : 0;
+    const fieldStars = Number(player[`level${lvl}Stars`]) || 0;
+    const bestStars = Math.max(progStars, fieldStars);
+
+    if (player[`level${lvl}Stars`] !== bestStars) {
+      player[`level${lvl}Stars`] = bestStars;
+    }
+
+    if (prog && progStars !== bestStars) {
+      player.levelProgress.set(key, { score: progScore, stars: bestStars });
+    } else if (!prog && bestStars > 0) {
+      player.levelProgress.set(key, { score: 0, stars: bestStars });
+    }
+
+    if (lvl <= 5) {
+      easyScore += progScore;
+    } else if (lvl <= 8) {
+      mediumScore += progScore;
+    } else {
+      hardScore += progScore;
+    }
+    totalStars += bestStars;
+  }
+
+  if (player.easyScore !== easyScore) player.easyScore = easyScore;
+  if (player.mediumScore !== mediumScore) player.mediumScore = mediumScore;
+  if (player.hardScore !== hardScore) player.hardScore = hardScore;
+  if (player.totalStars !== totalStars) player.totalStars = totalStars;
+
+  const totalScore = easyScore + mediumScore + hardScore;
+  if (player.totalScore !== totalScore) player.totalScore = totalScore;
+}
+
+function buildLevelStarsPayload(playerObj) {
+  const individualFields = {};
+  const levelStars = {};
+  const unlockedLevel = Number(playerObj.unlockedLevel) || 1;
+  const rawProgress = playerObj.levelProgress instanceof Map
+    ? Object.fromEntries(playerObj.levelProgress)
+    : (playerObj.levelProgress || {});
+
+  for (const lvl of LEVEL_NUMS) {
+    const key = String(lvl);
+    const prog = rawProgress[key];
+    const progStars = prog ? Number(prog.stars) || 0 : 0;
+    const fieldStars = Number(playerObj[`level${lvl}Stars`]) || 0;
+    const bestStars = Math.max(progStars, fieldStars);
+
+    // Hanya tampilkan bintang untuk level yang sudah terlewati (< unlockedLevel)
+    const visibleStars = lvl < unlockedLevel ? bestStars : 0;
+
+    individualFields[`level${lvl}Stars`] = visibleStars;
+    levelStars[key] = visibleStars;
+  }
+
+  return { individualFields, levelStars, rawProgress };
+}
+
+function formatPlayerResponse(player, classStats) {
+  const { individualFields, levelStars, rawProgress } = buildLevelStarsPayload(player);
+
+  return {
+    absen: player.absen,
+    nickname: player.nickname,
+    unlockedLevel: player.unlockedLevel,
+    ...individualFields,
+    levelStars,
+    levelProgress: rawProgress,
+    easyScore: player.easyScore,
+    mediumScore: player.mediumScore,
+    hardScore: player.hardScore,
+    totalScore: player.totalScore,
+    totalStars: player.totalStars,
+    classAverage: classStats.classAverage,
+    diffPercent: classStats.diffPercent,
+    comparisonText: classStats.comparisonText
+  };
+}
 
 // ==========================================
 // HELPER: CALCULATE CLASS STATS
@@ -211,36 +317,25 @@ app.post('/api/login', async (req, res) => {
         absen: absenNum,
         nickname: trimmedNickname || `Siswa-${absenNum}`,
         unlockedLevel: 1,
-        levelProgress: {},
-        easyScore: 0,
-        mediumScore: 0,
-        hardScore: 0,
-        totalScore: 0,
-        totalStars: 0
+        levelProgress: {}
       });
+      syncAndRecalculatePlayer(player);
       await player.save();
-    } else if (trimmedNickname && trimmedNickname !== player.nickname) {
-      player.nickname = trimmedNickname;
-      await player.save();
+    } else {
+      if (trimmedNickname && trimmedNickname !== player.nickname) {
+        player.nickname = trimmedNickname;
+      }
+      syncAndRecalculatePlayer(player);
+      if (player.isModified()) {
+        await player.save();
+      }
     }
 
     const classStats = await calculateClassStats(player.totalScore);
 
     return res.status(200).json({
       success: true,
-      data: {
-        absen: player.absen,
-        nickname: player.nickname,
-        unlockedLevel: player.unlockedLevel,
-        easyScore: player.easyScore,
-        mediumScore: player.mediumScore,
-        hardScore: player.hardScore,
-        totalScore: player.totalScore,
-        totalStars: player.totalStars,
-        classAverage: classStats.classAverage,
-        diffPercent: classStats.diffPercent,
-        comparisonText: classStats.comparisonText
-      }
+      data: formatPlayerResponse(player, classStats)
     });
   } catch (error) {
     console.error('Error on POST /api/login:', error);
@@ -285,45 +380,27 @@ app.post('/api/save', async (req, res) => {
       });
     }
 
-    // Pastikan levelProgress terinisialisasi
     if (!player.levelProgress) {
       player.levelProgress = new Map();
     }
 
-    // Logika Anti-Farming: Simpan skor dan bintang tertinggi
+    // Logika Anti-Farming: Simpan skor dan bintang tertinggi untuk level ini
     const levelKey = String(levelNum);
     const currentProgress = player.levelProgress.get(levelKey);
-    const bestScore = currentProgress ? Math.max(Number(currentProgress.score) || 0, scoreNum) : scoreNum;
-    const bestStars = currentProgress ? Math.max(Number(currentProgress.stars) || 0, starsNum) : starsNum;
+    const currentBestScore = currentProgress ? Number(currentProgress.score) || 0 : 0;
+    const currentBestStars = Math.max(
+      currentProgress ? Number(currentProgress.stars) || 0 : 0,
+      Number(player[`level${levelNum}Stars`]) || 0
+    );
+
+    const bestScore = Math.max(currentBestScore, scoreNum);
+    const bestStars = Math.max(currentBestStars, starsNum);
 
     player.levelProgress.set(levelKey, { score: bestScore, stars: bestStars });
+    player[`level${levelNum}Stars`] = bestStars;
 
-    // Hitung Ulang Skor Mode & Total
-    let easyScore = 0;
-    let mediumScore = 0;
-    let hardScore = 0;
-    let totalStars = 0;
-
-    for (const [lvl, val] of player.levelProgress.entries()) {
-      const l = Number(lvl);
-      const s = Number(val.score) || 0;
-      const st = Number(val.stars) || 0;
-
-      if (l >= 1 && l <= 5) {
-        easyScore += s;
-      } else if (l >= 6 && l <= 8) {
-        mediumScore += s;
-      } else if (l >= 9 && l <= 10) {
-        hardScore += s;
-      }
-      totalStars += st;
-    }
-
-    player.easyScore = easyScore;
-    player.mediumScore = mediumScore;
-    player.hardScore = hardScore;
-    player.totalStars = totalStars;
-    player.totalScore = easyScore + mediumScore + hardScore;
+    // Sinkronkan bintang level 1-10 & hitung ulang skor per mode + total
+    syncAndRecalculatePlayer(player);
 
     // Logika Unlock Level
     if (levelNum >= player.unlockedLevel && player.unlockedLevel <= 10) {
@@ -336,20 +413,7 @@ app.post('/api/save', async (req, res) => {
 
     return res.status(200).json({
       success: true,
-      data: {
-        absen: player.absen,
-        nickname: player.nickname,
-        unlockedLevel: player.unlockedLevel,
-        levelProgress: Object.fromEntries(player.levelProgress),
-        easyScore: player.easyScore,
-        mediumScore: player.mediumScore,
-        hardScore: player.hardScore,
-        totalScore: player.totalScore,
-        totalStars: player.totalStars,
-        classAverage: classStats.classAverage,
-        diffPercent: classStats.diffPercent,
-        comparisonText: classStats.comparisonText
-      }
+      data: formatPlayerResponse(player, classStats)
     });
   } catch (error) {
     console.error('Error on POST /api/save:', error);
@@ -366,9 +430,10 @@ app.post('/api/save', async (req, res) => {
 // ==========================================
 app.get('/api/leaderboard', async (req, res) => {
   try {
+    const levelSelectFields = LEVEL_NUMS.map((lvl) => `level${lvl}Stars`).join(' ');
     const players = await Player.find({})
       .sort({ totalScore: -1, updatedAt: 1 })
-      .select('absen nickname unlockedLevel easyScore mediumScore hardScore totalScore totalStars updatedAt createdAt')
+      .select(`absen nickname unlockedLevel levelProgress ${levelSelectFields} easyScore mediumScore hardScore totalScore totalStars updatedAt createdAt`)
       .lean();
 
     const totalPlayers = players.length;
@@ -377,11 +442,20 @@ app.get('/api/leaderboard', async (req, res) => {
     let avgMedium = 0;
     let avgHard = 0;
 
+    const formattedPlayers = players.map((p) => {
+      const { individualFields, levelStars } = buildLevelStarsPayload(p);
+      return {
+        ...p,
+        ...individualFields,
+        levelStars
+      };
+    });
+
     if (totalPlayers > 0) {
-      const sumTotal = players.reduce((sum, p) => sum + (p.totalScore || 0), 0);
-      const sumEasy = players.reduce((sum, p) => sum + (p.easyScore || 0), 0);
-      const sumMedium = players.reduce((sum, p) => sum + (p.mediumScore || 0), 0);
-      const sumHard = players.reduce((sum, p) => sum + (p.hardScore || 0), 0);
+      const sumTotal = formattedPlayers.reduce((sum, p) => sum + (p.totalScore || 0), 0);
+      const sumEasy = formattedPlayers.reduce((sum, p) => sum + (p.easyScore || 0), 0);
+      const sumMedium = formattedPlayers.reduce((sum, p) => sum + (p.mediumScore || 0), 0);
+      const sumHard = formattedPlayers.reduce((sum, p) => sum + (p.hardScore || 0), 0);
 
       classAverage = Math.round(sumTotal / totalPlayers);
       avgEasy = Math.round(sumEasy / totalPlayers);
@@ -398,7 +472,7 @@ app.get('/api/leaderboard', async (req, res) => {
         avgHard,
         totalPlayers
       },
-      data: players
+      data: formattedPlayers
     });
   } catch (error) {
     console.error('Error on GET /api/leaderboard:', error);
@@ -418,6 +492,6 @@ module.exports = app;
 if (process.env.NODE_ENV !== 'production' && require.main === module) {
   const PORT = process.env.PORT || 3000;
   app.listen(PORT, () => {
-    console.log(`Server running locally on http://localhost:${PORT}`);
+    console.log(`Server (indexnew.js) running locally on http://localhost:${PORT}`);
   });
 }
