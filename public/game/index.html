@@ -10,9 +10,161 @@
   <meta name="apple-mobile-web-app-capable" content="yes"/>
   <style>
     html, body { height: 100%; padding: 0; margin: 0 }
-    #app { height: 100%; width: 100%; }
-  </style>
+#app, #preso { height: 100%; width: 100%; transform: scale(1.025) !important; transform-origin: center center !important; }
 
+#rotate-hint {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.82);
+  color: #fff;
+  z-index: 99999;
+  padding: 24px;
+  cursor: pointer;
+  touch-action: manipulation;
+  pointer-events: auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+#rotate-hint .icon {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+#rotate-hint .title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+#rotate-hint .desc {
+  font-size: 15px;
+  line-height: 1;
+  opacity: 0.95;
+}
+
+body { background: #000000 !important }
+  </style>
+<script>
+  function requestFullscreenSafe() {
+    if (document.fullscreenElement) return;
+
+    var elem = document.documentElement;
+    var methods = ['requestFullscreen', 'webkitRequestFullscreen', 'mozRequestFullScreen', 'msRequestFullscreen'];
+
+    for (var i = 0; i < methods.length; i++) {
+      if (elem[methods[i]]) {
+        try {
+          elem[methods[i]]();
+          return;
+        } catch (error) {}
+      }
+    }
+  }
+
+  function showRotateHint() {
+    var hint = document.getElementById('rotate-hint');
+    if (!hint) return;
+
+    var isMobile = /Android|iPhone|iPad|iPod|Opera Mini|IEMobile|Mobile/i.test(navigator.userAgent);
+    var isPortrait = window.innerHeight > window.innerWidth;
+
+    hint.style.display = isMobile && isPortrait ? 'flex' : 'none';
+  }
+
+  function updateRotateHintMessage(message) {
+    var desc = document.querySelector('#rotate-hint .desc');
+    if (desc) {
+      desc.textContent = message;
+    }
+  }
+
+  function tryRotateToLandscape() {
+    var hint = document.getElementById('rotate-hint');
+    if (!hint) return;
+
+    var descFallback = 'Rotasi otomatis gagal. Silakan putar layar secara manual.';
+
+    var orientation = screen.orientation || screen.mozOrientation || screen.msOrientation;
+    var lockPromise = null;
+
+    if (orientation && orientation.lock) {
+      try {
+        lockPromise = orientation.lock('landscape');
+      } catch (error) {
+        lockPromise = Promise.reject(error);
+      }
+    } else if (screen.lockOrientation) {
+      try {
+        var locked = screen.lockOrientation('landscape');
+        if (!locked) {
+          throw new Error('lockOrientation returned false');
+        }
+        return;
+      } catch (error) {
+        updateRotateHintMessage(descFallback);
+        return;
+      }
+    } else {
+      updateRotateHintMessage(descFallback);
+      return;
+    }
+
+    if (lockPromise) {
+      lockPromise.catch(function () {
+        updateRotateHintMessage(descFallback);
+      });
+    }
+  }
+
+  function attachGlobalFullscreenTrigger() {
+    var events = ['click', 'touchend'];
+
+    events.forEach(function (evt) {
+      document.addEventListener(evt, function () {
+        if (!document.fullscreenElement) {
+          requestFullscreenSafe();
+        }
+      }, { passive: true });
+    });
+  }
+
+  function attachRotateHintClick() {
+    var hint = document.getElementById('rotate-hint');
+    if (!hint) return;
+
+    ['click', 'touchend', 'pointerup'].forEach(function (evt) {
+      hint.addEventListener(evt, function (e) {
+        e.stopPropagation();
+        tryRotateToLandscape();
+        requestFullscreenSafe();
+        showRotateHint();
+      }, { passive: true });
+    });
+  }
+
+  window.addEventListener('load', function () {
+    attachGlobalFullscreenTrigger();
+    requestFullscreenSafe();
+    attachRotateHintClick();
+    showRotateHint();
+  });
+  window.addEventListener('resize', showRotateHint);
+  setTimeout(function () {
+    requestFullscreenSafe();
+    showRotateHint();
+  }, 1000);
+</script>
+<div id="rotate-hint">
+  <div>
+    <div class="icon">🔄</div>
+    <div class="title">Putar layar ke horizontal</div>
+    <div class="desc">Agar tampilan lebih nyaman saat dibuka di ponsel.</div>
+  </div>
+</div>
   <script>
     window.DS = {};
     window.globals = {
