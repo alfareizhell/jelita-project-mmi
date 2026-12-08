@@ -2,467 +2,470 @@ function ExecuteScript(strId)
 {
   switch (strId)
   {
-      case "5xAUA10imqS":
+      case "6655B9Gystq":
         Script1();
         break;
-      case "6YrmQ2qRPua":
+      case "5UnLXEIvY91":
         Script2();
         break;
-      case "63N7Nw7rMzF":
+      case "6OMd3CpXNNC":
         Script3();
         break;
-      case "6jMtF7mlt2w":
+      case "5raQ4zY1TDK":
         Script4();
         break;
-      case "5aHHe6PRNdJ":
+      case "5p7aDWyZG3X":
         Script5();
         break;
-      case "6HSE6p3xJGZ":
+      case "5vdyaDwL4IB":
         Script6();
         break;
-      case "5yeorkVgA0p":
+      case "5hO0tVXnk9x":
         Script7();
         break;
-      case "5VppIs9SOhr":
+      case "6MmgmoNcIzC":
         Script8();
         break;
-      case "6Af8zYkg2Zi":
+      case "6Xs6iBmfxZI":
         Script9();
         break;
-      case "6L8tfbGkrF0":
+      case "6EOh56ECvOu":
         Script10();
         break;
-      case "6cVvccikEGQ":
+      case "6I6pwO9cbVr":
         Script11();
         break;
-      case "69yuSjxTv3j":
+      case "6gOuZ66nfrd":
         Script12();
         break;
-      case "64lSs4Xgbbs":
+      case "6Vu7HNWfgX0":
         Script13();
         break;
-      case "5nibuVauGFp":
+      case "5r0tqycpNUc":
         Script14();
         break;
-      case "6LLLszM9mDi":
+      case "6mOiQBiENrL":
         Script15();
         break;
-      case "6Xtk9HF5z1F":
+      case "63wUi4xnuas":
         Script16();
         break;
-      case "61aCIybXcrS":
+      case "6jFwW1sOpIo":
         Script17();
         break;
-      case "5mP2XL00Nhq":
+      case "5wz41NTjTSP":
         Script18();
         break;
-      case "5zsXvsOOtdX":
+      case "5y3Ji15Ia5C":
         Script19();
         break;
-      case "69ErlPKqp83":
+      case "6OcSqyQMQo0":
         Script20();
         break;
-      case "5nTHNb7L2NX":
+      case "5fpWcVve8Rg":
         Script21();
         break;
-      case "5n0Ac6RywmK":
+      case "6DfGNFvbOen":
         Script22();
         break;
-      case "6QxfvZV7xxo":
+      case "5wyi17X86Wv":
         Script23();
         break;
-      case "6byJyimcbE0":
+      case "61CW3khKZt2":
         Script24();
         break;
-      case "5touBPPfgOY":
+      case "5y5oCBeEyir":
         Script25();
         break;
-      case "6FRiOqBPeKL":
+      case "5n2gONurOOb":
         Script26();
         break;
-      case "6dzu83IdWbV":
+      case "5yk9tFvCBz4":
         Script27();
         break;
-      case "6jtEyoudwAV":
+      case "64b54LUDXDW":
         Script28();
         break;
-      case "6GJUW38JrSV":
+      case "6ah9xwxjCvc":
         Script29();
         break;
-      case "5z0qTxHKl6a":
+      case "67hl5wvvkqQ":
         Script30();
         break;
-      case "5cBIO0izeva":
+      case "5ozmWrta9ia":
         Script31();
         break;
-      case "6ZxMp6d2MnX":
+      case "5zdWFt7lImT":
         Script32();
         break;
-      case "5sb3mppa2rh":
+      case "5mQB6MyuPg6":
         Script33();
         break;
-      case "6o21tO3BhHY":
+      case "6UvIKbFQntB":
         Script34();
         break;
-      case "5xJ41l0zrUw":
+      case "64CPArW9ciW":
         Script35();
         break;
-      case "5Uyrbf95Yd7":
+      case "5VKthrIDI0t":
         Script36();
         break;
-      case "64yzIxI6ilB":
+      case "6aQO2X4OpsQ":
         Script37();
         break;
-      case "6EuzqZb6lHC":
+      case "6S10sOZQayE":
         Script38();
         break;
-      case "6gXLdSCPcVQ":
+      case "5oLzZccYzxE":
         Script39();
         break;
-      case "6GcT9eN3Rv6":
+      case "6Km1SvsPmi5":
         Script40();
         break;
-      case "5k6Cz4Pc4g3":
+      case "6CMnuG3dItD":
         Script41();
         break;
-      case "68res03IvG4":
+      case "6KLxpQDq93l":
         Script42();
         break;
-      case "6Xsdy8jPZvl":
+      case "6LWqENvaTr3":
         Script43();
         break;
-      case "66FVf8mAARe":
+      case "6mtST8DYeQf":
         Script44();
         break;
-      case "6rSCoE4oCEZ":
+      case "65N90HXDeOy":
         Script45();
         break;
-      case "6Ss8LKJuWsQ":
+      case "64vLhvy72FJ":
         Script46();
         break;
-      case "5jK1WlmEOo2":
+      case "5uYzksxlQLW":
         Script47();
         break;
-      case "5v8Bcm6BTKv":
+      case "6KtyTDuXkLQ":
         Script48();
         break;
-      case "6IBf4thZkCk":
+      case "69RF6HGEjGI":
         Script49();
         break;
-      case "6YhBFso3aAR":
+      case "6ng4JpnSQSN":
         Script50();
         break;
-      case "6bPn0x8aodg":
+      case "6ks9UPxomrl":
         Script51();
         break;
-      case "5ne0AKuIcw7":
+      case "6SlCKAr0TWY":
         Script52();
         break;
-      case "6gLU04DV0HU":
+      case "5vMkmCl38Kg":
         Script53();
         break;
-      case "5yfdud2VPUN":
+      case "5zvViX9W0nw":
         Script54();
         break;
-      case "5XvIFU7HbQt":
+      case "64xDzCDCXDL":
         Script55();
         break;
-      case "6RBo3Pa8Meb":
+      case "5qGTJqdtrGI":
         Script56();
         break;
-      case "5rGytYcqNEQ":
+      case "6hzaiH89cQ4":
         Script57();
         break;
-      case "6QdtZfGQ01a":
+      case "6beuaKdJlM9":
         Script58();
         break;
-      case "5pVHrmveP0A":
+      case "6Mn3dIdtj2A":
         Script59();
         break;
-      case "6aWLPDTqRYX":
+      case "6r3uK9MtuXu":
         Script60();
         break;
-      case "6eoSMamrrN4":
+      case "5XnkMAv4OPQ":
         Script61();
         break;
-      case "5kSNaU1CZUb":
+      case "5ySi029kMqw":
         Script62();
         break;
-      case "5miyF7BXNRv":
+      case "6KXJCwk2ktL":
         Script63();
         break;
-      case "5ldNgL14DNZ":
+      case "5apuNQ6lket":
         Script64();
         break;
-      case "5qEnoYPr550":
+      case "63uHsbxfR62":
         Script65();
         break;
-      case "6Hglq3Uyzeo":
+      case "6WfJVQZZDWA":
         Script66();
         break;
-      case "5wCtnRJZ9s1":
+      case "6bKri5ZjgdY":
         Script67();
         break;
-      case "6FCMuY2K61k":
+      case "5XWxXbJHlZo":
         Script68();
         break;
-      case "5j7n553Jk0V":
+      case "6eJfXY0edQH":
         Script69();
         break;
-      case "6AIojeBaguS":
+      case "6E1GhPfCnt1":
         Script70();
         break;
-      case "6J06xkADb3O":
+      case "6EXsOrEg19z":
         Script71();
         break;
-      case "5pVJEFwDHUG":
+      case "6n95gjVt1sy":
         Script72();
         break;
-      case "6Fo2dSMSSbr":
+      case "5h1uPynslm8":
         Script73();
         break;
-      case "5bc479NcOAh":
+      case "5p4eqqNlkge":
         Script74();
         break;
-      case "5lObPpq9SPk":
+      case "5iJdw6M08Jw":
         Script75();
         break;
-      case "61QIwmRPun6":
+      case "5k5EkaWFKGl":
         Script76();
         break;
-      case "6ChhTnr0T6p":
+      case "5pPRhJiI8da":
         Script77();
         break;
-      case "6VPFoRbO0Da":
+      case "5q5kHnmGAzj":
         Script78();
         break;
-      case "6NEyAMzw0zM":
+      case "6a3CiQZqDka":
         Script79();
         break;
-      case "6d0mYfYqCDC":
+      case "6qJ2s58xdnR":
         Script80();
         break;
-      case "6R8exnH36QC":
+      case "6jJDB8e5esw":
         Script81();
         break;
-      case "6W2IhRRhOJt":
+      case "6Tei02PU4Gs":
         Script82();
         break;
-      case "65blHymBJs3":
+      case "6KP6hkmvZwB":
         Script83();
         break;
-      case "6IKsia3Rm61":
+      case "6FDnQF7YeIP":
         Script84();
         break;
-      case "6ZLvnoe8hso":
+      case "5uyGrUSOCO3":
         Script85();
         break;
-      case "5m098481eED":
+      case "5kkQFykk0RC":
         Script86();
         break;
-      case "6ZNzgTOMrim":
+      case "5VXSmmlk0En":
         Script87();
         break;
-      case "5fjAFaN2l8I":
+      case "6cNPmzzHm1O":
         Script88();
         break;
-      case "6MjB7cvveuX":
+      case "6Op8s1xUpB1":
         Script89();
         break;
-      case "5aaYbUymXvZ":
+      case "6YDuiaR3BEc":
         Script90();
         break;
-      case "6ZoTn7RKhZc":
+      case "6OGGH9Gk3a1":
         Script91();
         break;
-      case "697GCMPrzLr":
+      case "6AGKYvazjpk":
         Script92();
         break;
-      case "6Q9T892RPBv":
+      case "6VgADIeWJid":
         Script93();
         break;
-      case "6ce6uKGX9ul":
+      case "65AD0b0G1H6":
         Script94();
         break;
-      case "6pirNCYzbUN":
+      case "5UmMoqK0VWy":
         Script95();
         break;
-      case "6i4Nf9ZRqR4":
+      case "6UcCUEzkVRd":
         Script96();
         break;
-      case "6RkMxdIFQmc":
+      case "6UHuKpSGRo9":
         Script97();
         break;
-      case "6B0FsmJdKSf":
+      case "6mjIGurI0Dr":
         Script98();
         break;
-      case "5hQTArKROnD":
+      case "6MX5XvwyXz2":
         Script99();
         break;
-      case "6Gi1jzjkRlO":
+      case "6IWGKH8zfrY":
         Script100();
         break;
-      case "5plHHVNyRU8":
+      case "6pOMcooVBnk":
         Script101();
         break;
-      case "5ipK7lbBrK2":
+      case "6CkEutkKwMo":
         Script102();
         break;
-      case "66PVz0tYHVV":
+      case "6glUo5VLmhe":
         Script103();
         break;
-      case "5wR2hX1tS5B":
+      case "62SCTk37WfL":
         Script104();
         break;
-      case "6WXUy1fplEG":
+      case "61GqqTRoVA9":
         Script105();
         break;
-      case "6XQbiH2yr6j":
+      case "5gr4ejJvV2U":
         Script106();
         break;
-      case "6EhKz3ok9Zc":
+      case "6Rw2f0riyVv":
         Script107();
         break;
-      case "6oJcjkwxAIs":
+      case "5gYhCijlmF5":
         Script108();
         break;
-      case "6IjSSiBtewl":
+      case "6fFtKhj9M6H":
         Script109();
         break;
-      case "6lLJEqA8RD4":
+      case "6ULstYaSk1J":
         Script110();
         break;
-      case "6o9WdK5X8aa":
+      case "5qJPY4SZIHP":
         Script111();
         break;
-      case "6Cls0YpxJJA":
+      case "6qJJG0hifYd":
         Script112();
         break;
-      case "6nfmKTrxoDL":
+      case "6gnLuirCeGn":
         Script113();
         break;
-      case "5u0UwWLEIhP":
+      case "5WWjaraBe3q":
         Script114();
         break;
-      case "5nfZS18ti8i":
+      case "5vzacSh97AU":
         Script115();
         break;
-      case "6B484dY4AJK":
+      case "5zsu0JPTRCV":
         Script116();
         break;
-      case "60K4s9LbTvI":
+      case "5ntVh1fAsvO":
         Script117();
         break;
-      case "5ZukH2gSJKS":
+      case "5fn6cCJ4Qw6":
         Script118();
         break;
-      case "6bfig0ungt3":
+      case "6UtyXSbX8cl":
         Script119();
         break;
-      case "63UgzZt3iW4":
+      case "671hzYPq4NB":
         Script120();
         break;
-      case "6lBS6yQeY9D":
+      case "6o7HwSEUQnt":
         Script121();
         break;
-      case "6AL8q8gJe6q":
+      case "6fip3JKa4zB":
         Script122();
         break;
-      case "5nkGjJE3iJN":
+      case "6PCSsUKqTjE":
         Script123();
         break;
-      case "5bgTKup0u4h":
+      case "5uxtIXfRcS9":
         Script124();
         break;
-      case "6528n8sJKN5":
+      case "5WP18G163f1":
         Script125();
         break;
-      case "6iJ7KaXRSCC":
+      case "6QQ9ZwQtZow":
         Script126();
         break;
-      case "5YlPDd5XeQm":
+      case "5tCqwIWHIlt":
         Script127();
         break;
-      case "5pXmw8WzTc2":
+      case "5sdFDmWTXGA":
         Script128();
         break;
-      case "6P3eEhKDb3x":
+      case "5qUPipztUUM":
         Script129();
         break;
-      case "6llX9IGSW7C":
+      case "6SLfEdK3Q3t":
         Script130();
         break;
-      case "5gSMw11clsM":
+      case "5keoxBCqeaR":
         Script131();
         break;
-      case "6MY9byHT6Th":
+      case "5YcUUZdkK0C":
         Script132();
         break;
-      case "5afQyUE3dNc":
+      case "6DtsZpj5KN4":
         Script133();
         break;
-      case "62CbMGNkvzw":
+      case "6jf06B0evec":
         Script134();
         break;
-      case "6AjyBXJo5Se":
+      case "5iy920RTV4I":
         Script135();
         break;
-      case "64qDfFAV21G":
+      case "6ircz6tqd1Z":
         Script136();
         break;
-      case "5cEHKn9cNAJ":
+      case "6Pr9MWNzsSn":
         Script137();
         break;
-      case "5VzwXVxTbCM":
+      case "6YOZKs9EPsS":
         Script138();
         break;
-      case "5cpmTgs7MCI":
+      case "5Z34TJRCGmH":
         Script139();
         break;
-      case "5fTMd788zLR":
+      case "6EfjU72idMc":
         Script140();
         break;
-      case "5n6ZdRl5nGN":
+      case "6KNKnal3jkF":
         Script141();
         break;
-      case "67307EjJIb3":
+      case "5Yz5dOEGoOE":
         Script142();
         break;
-      case "6kSu5tTA6js":
+      case "682QQP8pU8u":
         Script143();
         break;
-      case "5VWt4t34DWt":
+      case "5tnDZVGle5U":
         Script144();
         break;
-      case "6pl5yUeySbC":
+      case "6icYujwWcTy":
         Script145();
         break;
-      case "5d3hZf4Co3v":
+      case "6psZ1b40GsX":
         Script146();
         break;
-      case "6kYAl2yqTzZ":
+      case "6C5b9P7gDl9":
         Script147();
         break;
-      case "6gox6B5kXoW":
+      case "6C21GH8Eh8e":
         Script148();
         break;
-      case "6Jz8gpKRHma":
+      case "6X6E8yqTkJg":
         Script149();
         break;
-      case "6ZkBTeg1KEw":
+      case "6DthQKlU3uM":
         Script150();
         break;
-      case "5fvFpoMuFuk":
+      case "6kfKX5KTMA2":
         Script151();
         break;
-      case "6j3KOGDVjhf":
+      case "5k2Z6n7oFyD":
         Script152();
         break;
-      case "60oY24LKxhG":
+      case "6Fk0I6NIdvg":
         Script153();
         break;
-      case "5ddC7Z4xoto":
+      case "5gj9MBu6SU4":
         Script154();
+        break;
+      case "5pRAl6MVWQC":
+        Script155();
         break;
   }
 }
@@ -742,88 +745,22 @@ if (window.bgmAudio) {
 
 function Script9()
 {
-  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
-const API_BASE_URL = (function () {
-  const host = window.location.hostname;
-  if (host === "localhost" || host === "127.0.0.1") {
-    return window.location.port === "3000"
-      ? window.location.origin
-      : "http://localhost:3000";
-  }
-  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
-    return window.location.origin;
-  }
-  return "https://jelita.alfareizhel.my.id";
-})();
+  var player = GetPlayer();
+var status = player.GetVar("StatusAudio");
 
-(async function () {
-  const player = GetPlayer();
-  if (!player) return;
+// Cek apakah objek BGM sudah dibuat sebelumnya agar tidak dobel saat pindah slide
+if (!window.bgmAudio) {
+    window.bgmAudio = new Audio("bgm1.mpeg"); // Nama file musikmu
+    window.bgmAudio.loop = true;            // Otomatis mengulang
+    window.bgmAudio.volume = 0.5;           // Volume 50% (0.0 sampai 1.0)
+}
 
-  // Ambil nomor absen dari Storyline atau fallback ke localStorage
-  let absen = Number(player.GetVar("InputAbsen"));
-  if (!absen || isNaN(absen) || absen <= 0) {
-    const saved = localStorage.getItem("savedAbsen");
-    absen = saved ? Number(saved) : 0;
-  }
-
-  if (!absen || absen <= 0) {
-    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
-    return;
-  }
-
-  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
-  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
-  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
-
-  player.SetVar("StatusSinkron", 0); // 0 = Loading
-
-  try {
-    const response = await fetch(`${API_BASE_URL}/api/save`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        absen: absen,
-        level: levelAktif,
-        score: skorLevelIni,
-        stars: bintangLevelIni
-      })
-    });
-
-    if (!response.ok) {
-      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
-      try {
-        const errData = await response.json();
-        if (errData && errData.message) errMsg = errData.message;
-      } catch (_) {}
-      throw new Error(errMsg);
-    }
-
-    const result = await response.json();
-    if (result.success && result.data) {
-      const d = result.data;
-
-      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
-      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
-      player.SetVar("SkorEasy", d.easyScore || 0);
-      player.SetVar("SkorMedium", d.mediumScore || 0);
-      player.SetVar("SkorHard", d.hardScore || 0);
-      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
-      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
-      player.SetVar("RataRataKelas", d.classAverage || 0);
-      player.SetVar("PersenBanding", d.diffPercent || 0);
-      player.SetVar("TeksPerbandingan", d.comparisonText || "");
-
-      player.SetVar("StatusSinkron", 1); // 1 = Sukses
-    } else {
-      throw new Error("Respon server gagal diproses");
-    }
-  } catch (error) {
-    console.error("Gagal simpan skor level:", error);
-    player.SetVar("StatusSinkron", 2); // 2 = Gagal
-  }
-})();
-
+// Putar atau jeda sesuai nilai awal StatusAudio
+if (status === true) {
+    window.bgmAudio.play();
+} else {
+    window.bgmAudio.pause();
+}
 }
 
 function Script10()
@@ -1104,6 +1041,92 @@ const API_BASE_URL = (function () {
   const player = GetPlayer();
   if (!player) return;
 
+  // Ambil nomor absen dari Storyline atau fallback ke localStorage
+  let absen = Number(player.GetVar("InputAbsen"));
+  if (!absen || isNaN(absen) || absen <= 0) {
+    const saved = localStorage.getItem("savedAbsen");
+    absen = saved ? Number(saved) : 0;
+  }
+
+  if (!absen || absen <= 0) {
+    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
+    return;
+  }
+
+  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
+  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
+  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
+
+  player.SetVar("StatusSinkron", 0); // 0 = Loading
+
+  try {
+    const response = await fetch(`${API_BASE_URL}/api/save`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        absen: absen,
+        level: levelAktif,
+        score: skorLevelIni,
+        stars: bintangLevelIni
+      })
+    });
+
+    if (!response.ok) {
+      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
+      try {
+        const errData = await response.json();
+        if (errData && errData.message) errMsg = errData.message;
+      } catch (_) {}
+      throw new Error(errMsg);
+    }
+
+    const result = await response.json();
+    if (result.success && result.data) {
+      const d = result.data;
+
+      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
+      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
+      player.SetVar("SkorEasy", d.easyScore || 0);
+      player.SetVar("SkorMedium", d.mediumScore || 0);
+      player.SetVar("SkorHard", d.hardScore || 0);
+      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
+      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
+      player.SetVar("RataRataKelas", d.classAverage || 0);
+      player.SetVar("PersenBanding", d.diffPercent || 0);
+      player.SetVar("TeksPerbandingan", d.comparisonText || "");
+
+      player.SetVar("StatusSinkron", 1); // 1 = Sukses
+    } else {
+      throw new Error("Respon server gagal diproses");
+    }
+  } catch (error) {
+    console.error("Gagal simpan skor level:", error);
+    player.SetVar("StatusSinkron", 2); // 2 = Gagal
+  }
+})();
+
+}
+
+function Script14()
+{
+  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
+const API_BASE_URL = (function () {
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return window.location.port === "3000"
+      ? window.location.origin
+      : "http://localhost:3000";
+  }
+  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
+    return window.location.origin;
+  }
+  return "https://jelita.alfareizhel.my.id";
+})();
+
+(async function () {
+  const player = GetPlayer();
+  if (!player) return;
+
   let absen = Number(player.GetVar("InputAbsen"));
   if (!absen || isNaN(absen) || absen <= 0) {
     const saved = localStorage.getItem("savedAbsen");
@@ -1162,92 +1185,6 @@ const API_BASE_URL = (function () {
         const stars = lvl < unlocked ? (d["level" + lvl + "Stars"] || 0) : 0;
         player.SetVar("BintangLevel" + lvl, stars);
       }
-
-      player.SetVar("StatusSinkron", 1); // 1 = Sukses
-    } else {
-      throw new Error("Respon server gagal diproses");
-    }
-  } catch (error) {
-    console.error("Gagal simpan skor level:", error);
-    player.SetVar("StatusSinkron", 2); // 2 = Gagal
-  }
-})();
-
-}
-
-function Script14()
-{
-  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
-const API_BASE_URL = (function () {
-  const host = window.location.hostname;
-  if (host === "localhost" || host === "127.0.0.1") {
-    return window.location.port === "3000"
-      ? window.location.origin
-      : "http://localhost:3000";
-  }
-  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
-    return window.location.origin;
-  }
-  return "https://jelita.alfareizhel.my.id";
-})();
-
-(async function () {
-  const player = GetPlayer();
-  if (!player) return;
-
-  // Ambil nomor absen dari Storyline atau fallback ke localStorage
-  let absen = Number(player.GetVar("InputAbsen"));
-  if (!absen || isNaN(absen) || absen <= 0) {
-    const saved = localStorage.getItem("savedAbsen");
-    absen = saved ? Number(saved) : 0;
-  }
-
-  if (!absen || absen <= 0) {
-    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
-    return;
-  }
-
-  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
-  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
-  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
-
-  player.SetVar("StatusSinkron", 0); // 0 = Loading
-
-  try {
-    const response = await fetch(`${API_BASE_URL}/api/save`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        absen: absen,
-        level: levelAktif,
-        score: skorLevelIni,
-        stars: bintangLevelIni
-      })
-    });
-
-    if (!response.ok) {
-      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
-      try {
-        const errData = await response.json();
-        if (errData && errData.message) errMsg = errData.message;
-      } catch (_) {}
-      throw new Error(errMsg);
-    }
-
-    const result = await response.json();
-    if (result.success && result.data) {
-      const d = result.data;
-
-      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
-      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
-      player.SetVar("SkorEasy", d.easyScore || 0);
-      player.SetVar("SkorMedium", d.mediumScore || 0);
-      player.SetVar("SkorHard", d.hardScore || 0);
-      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
-      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
-      player.SetVar("RataRataKelas", d.classAverage || 0);
-      player.SetVar("PersenBanding", d.diffPercent || 0);
-      player.SetVar("TeksPerbandingan", d.comparisonText || "");
 
       player.SetVar("StatusSinkron", 1); // 1 = Sukses
     } else {
@@ -1711,6 +1648,92 @@ const API_BASE_URL = (function () {
   const player = GetPlayer();
   if (!player) return;
 
+  // Ambil nomor absen dari Storyline atau fallback ke localStorage
+  let absen = Number(player.GetVar("InputAbsen"));
+  if (!absen || isNaN(absen) || absen <= 0) {
+    const saved = localStorage.getItem("savedAbsen");
+    absen = saved ? Number(saved) : 0;
+  }
+
+  if (!absen || absen <= 0) {
+    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
+    return;
+  }
+
+  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
+  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
+  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
+
+  player.SetVar("StatusSinkron", 0); // 0 = Loading
+
+  try {
+    const response = await fetch(`${API_BASE_URL}/api/save`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        absen: absen,
+        level: levelAktif,
+        score: skorLevelIni,
+        stars: bintangLevelIni
+      })
+    });
+
+    if (!response.ok) {
+      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
+      try {
+        const errData = await response.json();
+        if (errData && errData.message) errMsg = errData.message;
+      } catch (_) {}
+      throw new Error(errMsg);
+    }
+
+    const result = await response.json();
+    if (result.success && result.data) {
+      const d = result.data;
+
+      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
+      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
+      player.SetVar("SkorEasy", d.easyScore || 0);
+      player.SetVar("SkorMedium", d.mediumScore || 0);
+      player.SetVar("SkorHard", d.hardScore || 0);
+      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
+      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
+      player.SetVar("RataRataKelas", d.classAverage || 0);
+      player.SetVar("PersenBanding", d.diffPercent || 0);
+      player.SetVar("TeksPerbandingan", d.comparisonText || "");
+
+      player.SetVar("StatusSinkron", 1); // 1 = Sukses
+    } else {
+      throw new Error("Respon server gagal diproses");
+    }
+  } catch (error) {
+    console.error("Gagal simpan skor level:", error);
+    player.SetVar("StatusSinkron", 2); // 2 = Gagal
+  }
+})();
+
+}
+
+function Script21()
+{
+  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
+const API_BASE_URL = (function () {
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return window.location.port === "3000"
+      ? window.location.origin
+      : "http://localhost:3000";
+  }
+  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
+    return window.location.origin;
+  }
+  return "https://jelita.alfareizhel.my.id";
+})();
+
+(async function () {
+  const player = GetPlayer();
+  if (!player) return;
+
   let absen = Number(player.GetVar("InputAbsen"));
   if (!absen || isNaN(absen) || absen <= 0) {
     const saved = localStorage.getItem("savedAbsen");
@@ -1769,92 +1792,6 @@ const API_BASE_URL = (function () {
         const stars = lvl < unlocked ? (d["level" + lvl + "Stars"] || 0) : 0;
         player.SetVar("BintangLevel" + lvl, stars);
       }
-
-      player.SetVar("StatusSinkron", 1); // 1 = Sukses
-    } else {
-      throw new Error("Respon server gagal diproses");
-    }
-  } catch (error) {
-    console.error("Gagal simpan skor level:", error);
-    player.SetVar("StatusSinkron", 2); // 2 = Gagal
-  }
-})();
-
-}
-
-function Script21()
-{
-  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
-const API_BASE_URL = (function () {
-  const host = window.location.hostname;
-  if (host === "localhost" || host === "127.0.0.1") {
-    return window.location.port === "3000"
-      ? window.location.origin
-      : "http://localhost:3000";
-  }
-  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
-    return window.location.origin;
-  }
-  return "https://jelita.alfareizhel.my.id";
-})();
-
-(async function () {
-  const player = GetPlayer();
-  if (!player) return;
-
-  // Ambil nomor absen dari Storyline atau fallback ke localStorage
-  let absen = Number(player.GetVar("InputAbsen"));
-  if (!absen || isNaN(absen) || absen <= 0) {
-    const saved = localStorage.getItem("savedAbsen");
-    absen = saved ? Number(saved) : 0;
-  }
-
-  if (!absen || absen <= 0) {
-    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
-    return;
-  }
-
-  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
-  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
-  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
-
-  player.SetVar("StatusSinkron", 0); // 0 = Loading
-
-  try {
-    const response = await fetch(`${API_BASE_URL}/api/save`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        absen: absen,
-        level: levelAktif,
-        score: skorLevelIni,
-        stars: bintangLevelIni
-      })
-    });
-
-    if (!response.ok) {
-      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
-      try {
-        const errData = await response.json();
-        if (errData && errData.message) errMsg = errData.message;
-      } catch (_) {}
-      throw new Error(errMsg);
-    }
-
-    const result = await response.json();
-    if (result.success && result.data) {
-      const d = result.data;
-
-      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
-      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
-      player.SetVar("SkorEasy", d.easyScore || 0);
-      player.SetVar("SkorMedium", d.mediumScore || 0);
-      player.SetVar("SkorHard", d.hardScore || 0);
-      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
-      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
-      player.SetVar("RataRataKelas", d.classAverage || 0);
-      player.SetVar("PersenBanding", d.diffPercent || 0);
-      player.SetVar("TeksPerbandingan", d.comparisonText || "");
 
       player.SetVar("StatusSinkron", 1); // 1 = Sukses
     } else {
@@ -1956,35 +1893,6 @@ const API_BASE_URL = (function () {
 
 function Script23()
 {
-  var player = GetPlayer();
-var detik = 20; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script24()
-{
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script25()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -2067,6 +1975,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script24()
+{
+  var player = GetPlayer();
+var detik = 20; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
+}
+
+function Script25()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
 }
 
 function Script26()
@@ -2157,35 +2094,6 @@ const API_BASE_URL = (function () {
 
 function Script27()
 {
-  var player = GetPlayer();
-var detik = 20; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script28()
-{
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script29()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -2268,6 +2176,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script28()
+{
+  var player = GetPlayer();
+var detik = 20; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
+}
+
+function Script29()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
 }
 
 function Script30()
@@ -2358,6 +2295,92 @@ const API_BASE_URL = (function () {
 
 function Script31()
 {
+  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
+const API_BASE_URL = (function () {
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return window.location.port === "3000"
+      ? window.location.origin
+      : "http://localhost:3000";
+  }
+  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
+    return window.location.origin;
+  }
+  return "https://jelita.alfareizhel.my.id";
+})();
+
+(async function () {
+  const player = GetPlayer();
+  if (!player) return;
+
+  // Ambil nomor absen dari Storyline atau fallback ke localStorage
+  let absen = Number(player.GetVar("InputAbsen"));
+  if (!absen || isNaN(absen) || absen <= 0) {
+    const saved = localStorage.getItem("savedAbsen");
+    absen = saved ? Number(saved) : 0;
+  }
+
+  if (!absen || absen <= 0) {
+    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
+    return;
+  }
+
+  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
+  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
+  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
+
+  player.SetVar("StatusSinkron", 0); // 0 = Loading
+
+  try {
+    const response = await fetch(`${API_BASE_URL}/api/save`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        absen: absen,
+        level: levelAktif,
+        score: skorLevelIni,
+        stars: bintangLevelIni
+      })
+    });
+
+    if (!response.ok) {
+      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
+      try {
+        const errData = await response.json();
+        if (errData && errData.message) errMsg = errData.message;
+      } catch (_) {}
+      throw new Error(errMsg);
+    }
+
+    const result = await response.json();
+    if (result.success && result.data) {
+      const d = result.data;
+
+      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
+      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
+      player.SetVar("SkorEasy", d.easyScore || 0);
+      player.SetVar("SkorMedium", d.mediumScore || 0);
+      player.SetVar("SkorHard", d.hardScore || 0);
+      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
+      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
+      player.SetVar("RataRataKelas", d.classAverage || 0);
+      player.SetVar("PersenBanding", d.diffPercent || 0);
+      player.SetVar("TeksPerbandingan", d.comparisonText || "");
+
+      player.SetVar("StatusSinkron", 1); // 1 = Sukses
+    } else {
+      throw new Error("Respon server gagal diproses");
+    }
+  } catch (error) {
+    console.error("Gagal simpan skor level:", error);
+    player.SetVar("StatusSinkron", 2); // 2 = Gagal
+  }
+})();
+
+}
+
+function Script32()
+{
   var player = GetPlayer();
 var detik = 20; // Samakan dengan durasi soal
 player.SetVar("WaktuSoal", detik);
@@ -2379,13 +2402,13 @@ window.timerSoal = setInterval(function() {
 }, 1000);
 }
 
-function Script32()
+function Script33()
 {
   clearInterval(window.timerSoal);
 player.SetVar("WaktuSoal", 0);
 }
 
-function Script33()
+function Script34()
 {
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
@@ -2463,92 +2486,6 @@ const API_BASE_URL = (function () {
         const stars = lvl < unlocked ? (d["level" + lvl + "Stars"] || 0) : 0;
         player.SetVar("BintangLevel" + lvl, stars);
       }
-
-      player.SetVar("StatusSinkron", 1); // 1 = Sukses
-    } else {
-      throw new Error("Respon server gagal diproses");
-    }
-  } catch (error) {
-    console.error("Gagal simpan skor level:", error);
-    player.SetVar("StatusSinkron", 2); // 2 = Gagal
-  }
-})();
-
-}
-
-function Script34()
-{
-  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
-const API_BASE_URL = (function () {
-  const host = window.location.hostname;
-  if (host === "localhost" || host === "127.0.0.1") {
-    return window.location.port === "3000"
-      ? window.location.origin
-      : "http://localhost:3000";
-  }
-  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
-    return window.location.origin;
-  }
-  return "https://jelita.alfareizhel.my.id";
-})();
-
-(async function () {
-  const player = GetPlayer();
-  if (!player) return;
-
-  // Ambil nomor absen dari Storyline atau fallback ke localStorage
-  let absen = Number(player.GetVar("InputAbsen"));
-  if (!absen || isNaN(absen) || absen <= 0) {
-    const saved = localStorage.getItem("savedAbsen");
-    absen = saved ? Number(saved) : 0;
-  }
-
-  if (!absen || absen <= 0) {
-    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
-    return;
-  }
-
-  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
-  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
-  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
-
-  player.SetVar("StatusSinkron", 0); // 0 = Loading
-
-  try {
-    const response = await fetch(`${API_BASE_URL}/api/save`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        absen: absen,
-        level: levelAktif,
-        score: skorLevelIni,
-        stars: bintangLevelIni
-      })
-    });
-
-    if (!response.ok) {
-      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
-      try {
-        const errData = await response.json();
-        if (errData && errData.message) errMsg = errData.message;
-      } catch (_) {}
-      throw new Error(errMsg);
-    }
-
-    const result = await response.json();
-    if (result.success && result.data) {
-      const d = result.data;
-
-      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
-      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
-      player.SetVar("SkorEasy", d.easyScore || 0);
-      player.SetVar("SkorMedium", d.mediumScore || 0);
-      player.SetVar("SkorHard", d.hardScore || 0);
-      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
-      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
-      player.SetVar("RataRataKelas", d.classAverage || 0);
-      player.SetVar("PersenBanding", d.diffPercent || 0);
-      player.SetVar("TeksPerbandingan", d.comparisonText || "");
 
       player.SetVar("StatusSinkron", 1); // 1 = Sukses
     } else {
@@ -2650,35 +2587,6 @@ const API_BASE_URL = (function () {
 
 function Script36()
 {
-  var player = GetPlayer();
-var detik = 20; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script37()
-{
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script38()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -2761,6 +2669,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script37()
+{
+  var player = GetPlayer();
+var detik = 20; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
+}
+
+function Script38()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
 }
 
 function Script39()
@@ -2851,35 +2788,6 @@ const API_BASE_URL = (function () {
 
 function Script40()
 {
-  var player = GetPlayer();
-var detik = 20; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script41()
-{
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script42()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -2962,6 +2870,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script41()
+{
+  var player = GetPlayer();
+var detik = 20; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
+}
+
+function Script42()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
 }
 
 function Script43()
@@ -3052,6 +2989,92 @@ const API_BASE_URL = (function () {
 
 function Script44()
 {
+  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
+const API_BASE_URL = (function () {
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return window.location.port === "3000"
+      ? window.location.origin
+      : "http://localhost:3000";
+  }
+  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
+    return window.location.origin;
+  }
+  return "https://jelita.alfareizhel.my.id";
+})();
+
+(async function () {
+  const player = GetPlayer();
+  if (!player) return;
+
+  // Ambil nomor absen dari Storyline atau fallback ke localStorage
+  let absen = Number(player.GetVar("InputAbsen"));
+  if (!absen || isNaN(absen) || absen <= 0) {
+    const saved = localStorage.getItem("savedAbsen");
+    absen = saved ? Number(saved) : 0;
+  }
+
+  if (!absen || absen <= 0) {
+    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
+    return;
+  }
+
+  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
+  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
+  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
+
+  player.SetVar("StatusSinkron", 0); // 0 = Loading
+
+  try {
+    const response = await fetch(`${API_BASE_URL}/api/save`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        absen: absen,
+        level: levelAktif,
+        score: skorLevelIni,
+        stars: bintangLevelIni
+      })
+    });
+
+    if (!response.ok) {
+      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
+      try {
+        const errData = await response.json();
+        if (errData && errData.message) errMsg = errData.message;
+      } catch (_) {}
+      throw new Error(errMsg);
+    }
+
+    const result = await response.json();
+    if (result.success && result.data) {
+      const d = result.data;
+
+      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
+      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
+      player.SetVar("SkorEasy", d.easyScore || 0);
+      player.SetVar("SkorMedium", d.mediumScore || 0);
+      player.SetVar("SkorHard", d.hardScore || 0);
+      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
+      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
+      player.SetVar("RataRataKelas", d.classAverage || 0);
+      player.SetVar("PersenBanding", d.diffPercent || 0);
+      player.SetVar("TeksPerbandingan", d.comparisonText || "");
+
+      player.SetVar("StatusSinkron", 1); // 1 = Sukses
+    } else {
+      throw new Error("Respon server gagal diproses");
+    }
+  } catch (error) {
+    console.error("Gagal simpan skor level:", error);
+    player.SetVar("StatusSinkron", 2); // 2 = Gagal
+  }
+})();
+
+}
+
+function Script45()
+{
   var player = GetPlayer();
 var detik = 20; // Samakan dengan durasi soal
 player.SetVar("WaktuSoal", detik);
@@ -3073,7 +3096,7 @@ window.timerSoal = setInterval(function() {
 }, 1000);
 }
 
-function Script45()
+function Script46()
 {
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
@@ -3164,96 +3187,10 @@ const API_BASE_URL = (function () {
 
 }
 
-function Script46()
+function Script47()
 {
   clearInterval(window.timerSoal);
 player.SetVar("WaktuSoal", 0);
-}
-
-function Script47()
-{
-  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
-const API_BASE_URL = (function () {
-  const host = window.location.hostname;
-  if (host === "localhost" || host === "127.0.0.1") {
-    return window.location.port === "3000"
-      ? window.location.origin
-      : "http://localhost:3000";
-  }
-  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
-    return window.location.origin;
-  }
-  return "https://jelita.alfareizhel.my.id";
-})();
-
-(async function () {
-  const player = GetPlayer();
-  if (!player) return;
-
-  // Ambil nomor absen dari Storyline atau fallback ke localStorage
-  let absen = Number(player.GetVar("InputAbsen"));
-  if (!absen || isNaN(absen) || absen <= 0) {
-    const saved = localStorage.getItem("savedAbsen");
-    absen = saved ? Number(saved) : 0;
-  }
-
-  if (!absen || absen <= 0) {
-    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
-    return;
-  }
-
-  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
-  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
-  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
-
-  player.SetVar("StatusSinkron", 0); // 0 = Loading
-
-  try {
-    const response = await fetch(`${API_BASE_URL}/api/save`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        absen: absen,
-        level: levelAktif,
-        score: skorLevelIni,
-        stars: bintangLevelIni
-      })
-    });
-
-    if (!response.ok) {
-      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
-      try {
-        const errData = await response.json();
-        if (errData && errData.message) errMsg = errData.message;
-      } catch (_) {}
-      throw new Error(errMsg);
-    }
-
-    const result = await response.json();
-    if (result.success && result.data) {
-      const d = result.data;
-
-      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
-      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
-      player.SetVar("SkorEasy", d.easyScore || 0);
-      player.SetVar("SkorMedium", d.mediumScore || 0);
-      player.SetVar("SkorHard", d.hardScore || 0);
-      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
-      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
-      player.SetVar("RataRataKelas", d.classAverage || 0);
-      player.SetVar("PersenBanding", d.diffPercent || 0);
-      player.SetVar("TeksPerbandingan", d.comparisonText || "");
-
-      player.SetVar("StatusSinkron", 1); // 1 = Sukses
-    } else {
-      throw new Error("Respon server gagal diproses");
-    }
-  } catch (error) {
-    console.error("Gagal simpan skor level:", error);
-    player.SetVar("StatusSinkron", 2); // 2 = Gagal
-  }
-})();
-
 }
 
 function Script48()
@@ -3344,35 +3281,6 @@ const API_BASE_URL = (function () {
 
 function Script49()
 {
-  var player = GetPlayer();
-var detik = 20; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script50()
-{
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script51()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -3455,6 +3363,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script50()
+{
+  var player = GetPlayer();
+var detik = 20; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
+}
+
+function Script51()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
 }
 
 function Script52()
@@ -3545,35 +3482,6 @@ const API_BASE_URL = (function () {
 
 function Script53()
 {
-  var player = GetPlayer();
-var detik = 20; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script54()
-{
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script55()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -3656,6 +3564,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script54()
+{
+  var player = GetPlayer();
+var detik = 20; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
+}
+
+function Script55()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
 }
 
 function Script56()
@@ -3746,6 +3683,92 @@ const API_BASE_URL = (function () {
 
 function Script57()
 {
+  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
+const API_BASE_URL = (function () {
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return window.location.port === "3000"
+      ? window.location.origin
+      : "http://localhost:3000";
+  }
+  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
+    return window.location.origin;
+  }
+  return "https://jelita.alfareizhel.my.id";
+})();
+
+(async function () {
+  const player = GetPlayer();
+  if (!player) return;
+
+  // Ambil nomor absen dari Storyline atau fallback ke localStorage
+  let absen = Number(player.GetVar("InputAbsen"));
+  if (!absen || isNaN(absen) || absen <= 0) {
+    const saved = localStorage.getItem("savedAbsen");
+    absen = saved ? Number(saved) : 0;
+  }
+
+  if (!absen || absen <= 0) {
+    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
+    return;
+  }
+
+  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
+  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
+  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
+
+  player.SetVar("StatusSinkron", 0); // 0 = Loading
+
+  try {
+    const response = await fetch(`${API_BASE_URL}/api/save`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        absen: absen,
+        level: levelAktif,
+        score: skorLevelIni,
+        stars: bintangLevelIni
+      })
+    });
+
+    if (!response.ok) {
+      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
+      try {
+        const errData = await response.json();
+        if (errData && errData.message) errMsg = errData.message;
+      } catch (_) {}
+      throw new Error(errMsg);
+    }
+
+    const result = await response.json();
+    if (result.success && result.data) {
+      const d = result.data;
+
+      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
+      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
+      player.SetVar("SkorEasy", d.easyScore || 0);
+      player.SetVar("SkorMedium", d.mediumScore || 0);
+      player.SetVar("SkorHard", d.hardScore || 0);
+      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
+      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
+      player.SetVar("RataRataKelas", d.classAverage || 0);
+      player.SetVar("PersenBanding", d.diffPercent || 0);
+      player.SetVar("TeksPerbandingan", d.comparisonText || "");
+
+      player.SetVar("StatusSinkron", 1); // 1 = Sukses
+    } else {
+      throw new Error("Respon server gagal diproses");
+    }
+  } catch (error) {
+    console.error("Gagal simpan skor level:", error);
+    player.SetVar("StatusSinkron", 2); // 2 = Gagal
+  }
+})();
+
+}
+
+function Script58()
+{
   var player = GetPlayer();
 var detik = 20; // Samakan dengan durasi soal
 player.SetVar("WaktuSoal", detik);
@@ -3767,7 +3790,7 @@ window.timerSoal = setInterval(function() {
 }, 1000);
 }
 
-function Script58()
+function Script59()
 {
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
@@ -3858,96 +3881,10 @@ const API_BASE_URL = (function () {
 
 }
 
-function Script59()
+function Script60()
 {
   clearInterval(window.timerSoal);
 player.SetVar("WaktuSoal", 0);
-}
-
-function Script60()
-{
-  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
-const API_BASE_URL = (function () {
-  const host = window.location.hostname;
-  if (host === "localhost" || host === "127.0.0.1") {
-    return window.location.port === "3000"
-      ? window.location.origin
-      : "http://localhost:3000";
-  }
-  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
-    return window.location.origin;
-  }
-  return "https://jelita.alfareizhel.my.id";
-})();
-
-(async function () {
-  const player = GetPlayer();
-  if (!player) return;
-
-  // Ambil nomor absen dari Storyline atau fallback ke localStorage
-  let absen = Number(player.GetVar("InputAbsen"));
-  if (!absen || isNaN(absen) || absen <= 0) {
-    const saved = localStorage.getItem("savedAbsen");
-    absen = saved ? Number(saved) : 0;
-  }
-
-  if (!absen || absen <= 0) {
-    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
-    return;
-  }
-
-  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
-  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
-  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
-
-  player.SetVar("StatusSinkron", 0); // 0 = Loading
-
-  try {
-    const response = await fetch(`${API_BASE_URL}/api/save`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        absen: absen,
-        level: levelAktif,
-        score: skorLevelIni,
-        stars: bintangLevelIni
-      })
-    });
-
-    if (!response.ok) {
-      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
-      try {
-        const errData = await response.json();
-        if (errData && errData.message) errMsg = errData.message;
-      } catch (_) {}
-      throw new Error(errMsg);
-    }
-
-    const result = await response.json();
-    if (result.success && result.data) {
-      const d = result.data;
-
-      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
-      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
-      player.SetVar("SkorEasy", d.easyScore || 0);
-      player.SetVar("SkorMedium", d.mediumScore || 0);
-      player.SetVar("SkorHard", d.hardScore || 0);
-      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
-      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
-      player.SetVar("RataRataKelas", d.classAverage || 0);
-      player.SetVar("PersenBanding", d.diffPercent || 0);
-      player.SetVar("TeksPerbandingan", d.comparisonText || "");
-
-      player.SetVar("StatusSinkron", 1); // 1 = Sukses
-    } else {
-      throw new Error("Respon server gagal diproses");
-    }
-  } catch (error) {
-    console.error("Gagal simpan skor level:", error);
-    player.SetVar("StatusSinkron", 2); // 2 = Gagal
-  }
-})();
-
 }
 
 function Script61()
@@ -4038,29 +3975,6 @@ const API_BASE_URL = (function () {
 
 function Script62()
 {
-  var player = GetPlayer();
-var detik = 20; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script63()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -4143,6 +4057,29 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script63()
+{
+  var player = GetPlayer();
+var detik = 20; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script64()
@@ -4233,35 +4170,6 @@ const API_BASE_URL = (function () {
 
 function Script65()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script66()
-{
-  var player = GetPlayer();
-var detik = 20; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script67()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -4344,6 +4252,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script66()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script67()
+{
+  var player = GetPlayer();
+var detik = 20; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script68()
@@ -4434,35 +4371,6 @@ const API_BASE_URL = (function () {
 
 function Script69()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script70()
-{
-  var player = GetPlayer();
-var detik = 20; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script71()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -4545,6 +4453,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script70()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script71()
+{
+  var player = GetPlayer();
+var detik = 20; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script72()
@@ -4635,11 +4572,97 @@ const API_BASE_URL = (function () {
 
 function Script73()
 {
+  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
+const API_BASE_URL = (function () {
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return window.location.port === "3000"
+      ? window.location.origin
+      : "http://localhost:3000";
+  }
+  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
+    return window.location.origin;
+  }
+  return "https://jelita.alfareizhel.my.id";
+})();
+
+(async function () {
+  const player = GetPlayer();
+  if (!player) return;
+
+  // Ambil nomor absen dari Storyline atau fallback ke localStorage
+  let absen = Number(player.GetVar("InputAbsen"));
+  if (!absen || isNaN(absen) || absen <= 0) {
+    const saved = localStorage.getItem("savedAbsen");
+    absen = saved ? Number(saved) : 0;
+  }
+
+  if (!absen || absen <= 0) {
+    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
+    return;
+  }
+
+  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
+  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
+  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
+
+  player.SetVar("StatusSinkron", 0); // 0 = Loading
+
+  try {
+    const response = await fetch(`${API_BASE_URL}/api/save`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        absen: absen,
+        level: levelAktif,
+        score: skorLevelIni,
+        stars: bintangLevelIni
+      })
+    });
+
+    if (!response.ok) {
+      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
+      try {
+        const errData = await response.json();
+        if (errData && errData.message) errMsg = errData.message;
+      } catch (_) {}
+      throw new Error(errMsg);
+    }
+
+    const result = await response.json();
+    if (result.success && result.data) {
+      const d = result.data;
+
+      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
+      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
+      player.SetVar("SkorEasy", d.easyScore || 0);
+      player.SetVar("SkorMedium", d.mediumScore || 0);
+      player.SetVar("SkorHard", d.hardScore || 0);
+      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
+      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
+      player.SetVar("RataRataKelas", d.classAverage || 0);
+      player.SetVar("PersenBanding", d.diffPercent || 0);
+      player.SetVar("TeksPerbandingan", d.comparisonText || "");
+
+      player.SetVar("StatusSinkron", 1); // 1 = Sukses
+    } else {
+      throw new Error("Respon server gagal diproses");
+    }
+  } catch (error) {
+    console.error("Gagal simpan skor level:", error);
+    player.SetVar("StatusSinkron", 2); // 2 = Gagal
+  }
+})();
+
+}
+
+function Script74()
+{
   clearInterval(window.timerSoal);
 player.SetVar("WaktuSoal", 0);
 }
 
-function Script74()
+function Script75()
 {
   var player = GetPlayer();
 var detik = 20; // Samakan dengan durasi soal
@@ -4662,7 +4685,7 @@ window.timerSoal = setInterval(function() {
 }, 1000);
 }
 
-function Script75()
+function Script76()
 {
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
@@ -4740,92 +4763,6 @@ const API_BASE_URL = (function () {
         const stars = lvl < unlocked ? (d["level" + lvl + "Stars"] || 0) : 0;
         player.SetVar("BintangLevel" + lvl, stars);
       }
-
-      player.SetVar("StatusSinkron", 1); // 1 = Sukses
-    } else {
-      throw new Error("Respon server gagal diproses");
-    }
-  } catch (error) {
-    console.error("Gagal simpan skor level:", error);
-    player.SetVar("StatusSinkron", 2); // 2 = Gagal
-  }
-})();
-
-}
-
-function Script76()
-{
-  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
-const API_BASE_URL = (function () {
-  const host = window.location.hostname;
-  if (host === "localhost" || host === "127.0.0.1") {
-    return window.location.port === "3000"
-      ? window.location.origin
-      : "http://localhost:3000";
-  }
-  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
-    return window.location.origin;
-  }
-  return "https://jelita.alfareizhel.my.id";
-})();
-
-(async function () {
-  const player = GetPlayer();
-  if (!player) return;
-
-  // Ambil nomor absen dari Storyline atau fallback ke localStorage
-  let absen = Number(player.GetVar("InputAbsen"));
-  if (!absen || isNaN(absen) || absen <= 0) {
-    const saved = localStorage.getItem("savedAbsen");
-    absen = saved ? Number(saved) : 0;
-  }
-
-  if (!absen || absen <= 0) {
-    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
-    return;
-  }
-
-  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
-  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
-  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
-
-  player.SetVar("StatusSinkron", 0); // 0 = Loading
-
-  try {
-    const response = await fetch(`${API_BASE_URL}/api/save`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        absen: absen,
-        level: levelAktif,
-        score: skorLevelIni,
-        stars: bintangLevelIni
-      })
-    });
-
-    if (!response.ok) {
-      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
-      try {
-        const errData = await response.json();
-        if (errData && errData.message) errMsg = errData.message;
-      } catch (_) {}
-      throw new Error(errMsg);
-    }
-
-    const result = await response.json();
-    if (result.success && result.data) {
-      const d = result.data;
-
-      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
-      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
-      player.SetVar("SkorEasy", d.easyScore || 0);
-      player.SetVar("SkorMedium", d.mediumScore || 0);
-      player.SetVar("SkorHard", d.hardScore || 0);
-      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
-      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
-      player.SetVar("RataRataKelas", d.classAverage || 0);
-      player.SetVar("PersenBanding", d.diffPercent || 0);
-      player.SetVar("TeksPerbandingan", d.comparisonText || "");
 
       player.SetVar("StatusSinkron", 1); // 1 = Sukses
     } else {
@@ -4927,35 +4864,6 @@ const API_BASE_URL = (function () {
 
 function Script78()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script79()
-{
-  var player = GetPlayer();
-var detik = 25; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script80()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -5038,6 +4946,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script79()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script80()
+{
+  var player = GetPlayer();
+var detik = 25; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script81()
@@ -5128,35 +5065,6 @@ const API_BASE_URL = (function () {
 
 function Script82()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script83()
-{
-  var player = GetPlayer();
-var detik = 25; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script84()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -5239,6 +5147,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script83()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script84()
+{
+  var player = GetPlayer();
+var detik = 25; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script85()
@@ -5329,35 +5266,6 @@ const API_BASE_URL = (function () {
 
 function Script86()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script87()
-{
-  var player = GetPlayer();
-var detik = 25; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script88()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -5440,6 +5348,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script87()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script88()
+{
+  var player = GetPlayer();
+var detik = 25; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script89()
@@ -5530,35 +5467,6 @@ const API_BASE_URL = (function () {
 
 function Script90()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script91()
-{
-  var player = GetPlayer();
-var detik = 25; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script92()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -5641,6 +5549,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script91()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script92()
+{
+  var player = GetPlayer();
+var detik = 25; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script93()
@@ -5731,11 +5668,97 @@ const API_BASE_URL = (function () {
 
 function Script94()
 {
+  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
+const API_BASE_URL = (function () {
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return window.location.port === "3000"
+      ? window.location.origin
+      : "http://localhost:3000";
+  }
+  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
+    return window.location.origin;
+  }
+  return "https://jelita.alfareizhel.my.id";
+})();
+
+(async function () {
+  const player = GetPlayer();
+  if (!player) return;
+
+  // Ambil nomor absen dari Storyline atau fallback ke localStorage
+  let absen = Number(player.GetVar("InputAbsen"));
+  if (!absen || isNaN(absen) || absen <= 0) {
+    const saved = localStorage.getItem("savedAbsen");
+    absen = saved ? Number(saved) : 0;
+  }
+
+  if (!absen || absen <= 0) {
+    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
+    return;
+  }
+
+  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
+  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
+  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
+
+  player.SetVar("StatusSinkron", 0); // 0 = Loading
+
+  try {
+    const response = await fetch(`${API_BASE_URL}/api/save`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        absen: absen,
+        level: levelAktif,
+        score: skorLevelIni,
+        stars: bintangLevelIni
+      })
+    });
+
+    if (!response.ok) {
+      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
+      try {
+        const errData = await response.json();
+        if (errData && errData.message) errMsg = errData.message;
+      } catch (_) {}
+      throw new Error(errMsg);
+    }
+
+    const result = await response.json();
+    if (result.success && result.data) {
+      const d = result.data;
+
+      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
+      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
+      player.SetVar("SkorEasy", d.easyScore || 0);
+      player.SetVar("SkorMedium", d.mediumScore || 0);
+      player.SetVar("SkorHard", d.hardScore || 0);
+      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
+      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
+      player.SetVar("RataRataKelas", d.classAverage || 0);
+      player.SetVar("PersenBanding", d.diffPercent || 0);
+      player.SetVar("TeksPerbandingan", d.comparisonText || "");
+
+      player.SetVar("StatusSinkron", 1); // 1 = Sukses
+    } else {
+      throw new Error("Respon server gagal diproses");
+    }
+  } catch (error) {
+    console.error("Gagal simpan skor level:", error);
+    player.SetVar("StatusSinkron", 2); // 2 = Gagal
+  }
+})();
+
+}
+
+function Script95()
+{
   clearInterval(window.timerSoal);
 player.SetVar("WaktuSoal", 0);
 }
 
-function Script95()
+function Script96()
 {
   var player = GetPlayer();
 var detik = 25; // Samakan dengan durasi soal
@@ -5758,7 +5781,7 @@ window.timerSoal = setInterval(function() {
 }, 1000);
 }
 
-function Script96()
+function Script97()
 {
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
@@ -5836,92 +5859,6 @@ const API_BASE_URL = (function () {
         const stars = lvl < unlocked ? (d["level" + lvl + "Stars"] || 0) : 0;
         player.SetVar("BintangLevel" + lvl, stars);
       }
-
-      player.SetVar("StatusSinkron", 1); // 1 = Sukses
-    } else {
-      throw new Error("Respon server gagal diproses");
-    }
-  } catch (error) {
-    console.error("Gagal simpan skor level:", error);
-    player.SetVar("StatusSinkron", 2); // 2 = Gagal
-  }
-})();
-
-}
-
-function Script97()
-{
-  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
-const API_BASE_URL = (function () {
-  const host = window.location.hostname;
-  if (host === "localhost" || host === "127.0.0.1") {
-    return window.location.port === "3000"
-      ? window.location.origin
-      : "http://localhost:3000";
-  }
-  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
-    return window.location.origin;
-  }
-  return "https://jelita.alfareizhel.my.id";
-})();
-
-(async function () {
-  const player = GetPlayer();
-  if (!player) return;
-
-  // Ambil nomor absen dari Storyline atau fallback ke localStorage
-  let absen = Number(player.GetVar("InputAbsen"));
-  if (!absen || isNaN(absen) || absen <= 0) {
-    const saved = localStorage.getItem("savedAbsen");
-    absen = saved ? Number(saved) : 0;
-  }
-
-  if (!absen || absen <= 0) {
-    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
-    return;
-  }
-
-  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
-  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
-  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
-
-  player.SetVar("StatusSinkron", 0); // 0 = Loading
-
-  try {
-    const response = await fetch(`${API_BASE_URL}/api/save`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        absen: absen,
-        level: levelAktif,
-        score: skorLevelIni,
-        stars: bintangLevelIni
-      })
-    });
-
-    if (!response.ok) {
-      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
-      try {
-        const errData = await response.json();
-        if (errData && errData.message) errMsg = errData.message;
-      } catch (_) {}
-      throw new Error(errMsg);
-    }
-
-    const result = await response.json();
-    if (result.success && result.data) {
-      const d = result.data;
-
-      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
-      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
-      player.SetVar("SkorEasy", d.easyScore || 0);
-      player.SetVar("SkorMedium", d.mediumScore || 0);
-      player.SetVar("SkorHard", d.hardScore || 0);
-      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
-      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
-      player.SetVar("RataRataKelas", d.classAverage || 0);
-      player.SetVar("PersenBanding", d.diffPercent || 0);
-      player.SetVar("TeksPerbandingan", d.comparisonText || "");
 
       player.SetVar("StatusSinkron", 1); // 1 = Sukses
     } else {
@@ -6023,35 +5960,6 @@ const API_BASE_URL = (function () {
 
 function Script99()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script100()
-{
-  var player = GetPlayer();
-var detik = 25; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script101()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -6134,6 +6042,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script100()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script101()
+{
+  var player = GetPlayer();
+var detik = 25; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script102()
@@ -6224,35 +6161,6 @@ const API_BASE_URL = (function () {
 
 function Script103()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script104()
-{
-  var player = GetPlayer();
-var detik = 25; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script105()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -6335,6 +6243,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script104()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script105()
+{
+  var player = GetPlayer();
+var detik = 25; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script106()
@@ -6425,35 +6362,6 @@ const API_BASE_URL = (function () {
 
 function Script107()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script108()
-{
-  var player = GetPlayer();
-var detik = 25; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script109()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -6536,6 +6444,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script108()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script109()
+{
+  var player = GetPlayer();
+var detik = 25; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script110()
@@ -6626,35 +6563,6 @@ const API_BASE_URL = (function () {
 
 function Script111()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script112()
-{
-  var player = GetPlayer();
-var detik = 25; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script113()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -6737,6 +6645,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script112()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script113()
+{
+  var player = GetPlayer();
+var detik = 25; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script114()
@@ -6827,35 +6764,6 @@ const API_BASE_URL = (function () {
 
 function Script115()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script116()
-{
-  var player = GetPlayer();
-var detik = 25; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script117()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -6938,6 +6846,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script116()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script117()
+{
+  var player = GetPlayer();
+var detik = 25; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script118()
@@ -7028,11 +6965,97 @@ const API_BASE_URL = (function () {
 
 function Script119()
 {
+  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
+const API_BASE_URL = (function () {
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return window.location.port === "3000"
+      ? window.location.origin
+      : "http://localhost:3000";
+  }
+  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
+    return window.location.origin;
+  }
+  return "https://jelita.alfareizhel.my.id";
+})();
+
+(async function () {
+  const player = GetPlayer();
+  if (!player) return;
+
+  // Ambil nomor absen dari Storyline atau fallback ke localStorage
+  let absen = Number(player.GetVar("InputAbsen"));
+  if (!absen || isNaN(absen) || absen <= 0) {
+    const saved = localStorage.getItem("savedAbsen");
+    absen = saved ? Number(saved) : 0;
+  }
+
+  if (!absen || absen <= 0) {
+    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
+    return;
+  }
+
+  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
+  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
+  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
+
+  player.SetVar("StatusSinkron", 0); // 0 = Loading
+
+  try {
+    const response = await fetch(`${API_BASE_URL}/api/save`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        absen: absen,
+        level: levelAktif,
+        score: skorLevelIni,
+        stars: bintangLevelIni
+      })
+    });
+
+    if (!response.ok) {
+      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
+      try {
+        const errData = await response.json();
+        if (errData && errData.message) errMsg = errData.message;
+      } catch (_) {}
+      throw new Error(errMsg);
+    }
+
+    const result = await response.json();
+    if (result.success && result.data) {
+      const d = result.data;
+
+      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
+      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
+      player.SetVar("SkorEasy", d.easyScore || 0);
+      player.SetVar("SkorMedium", d.mediumScore || 0);
+      player.SetVar("SkorHard", d.hardScore || 0);
+      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
+      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
+      player.SetVar("RataRataKelas", d.classAverage || 0);
+      player.SetVar("PersenBanding", d.diffPercent || 0);
+      player.SetVar("TeksPerbandingan", d.comparisonText || "");
+
+      player.SetVar("StatusSinkron", 1); // 1 = Sukses
+    } else {
+      throw new Error("Respon server gagal diproses");
+    }
+  } catch (error) {
+    console.error("Gagal simpan skor level:", error);
+    player.SetVar("StatusSinkron", 2); // 2 = Gagal
+  }
+})();
+
+}
+
+function Script120()
+{
   clearInterval(window.timerSoal);
 player.SetVar("WaktuSoal", 0);
 }
 
-function Script120()
+function Script121()
 {
   var player = GetPlayer();
 var detik = 25; // Samakan dengan durasi soal
@@ -7055,7 +7078,7 @@ window.timerSoal = setInterval(function() {
 }, 1000);
 }
 
-function Script121()
+function Script122()
 {
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
@@ -7133,92 +7156,6 @@ const API_BASE_URL = (function () {
         const stars = lvl < unlocked ? (d["level" + lvl + "Stars"] || 0) : 0;
         player.SetVar("BintangLevel" + lvl, stars);
       }
-
-      player.SetVar("StatusSinkron", 1); // 1 = Sukses
-    } else {
-      throw new Error("Respon server gagal diproses");
-    }
-  } catch (error) {
-    console.error("Gagal simpan skor level:", error);
-    player.SetVar("StatusSinkron", 2); // 2 = Gagal
-  }
-})();
-
-}
-
-function Script122()
-{
-  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
-const API_BASE_URL = (function () {
-  const host = window.location.hostname;
-  if (host === "localhost" || host === "127.0.0.1") {
-    return window.location.port === "3000"
-      ? window.location.origin
-      : "http://localhost:3000";
-  }
-  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
-    return window.location.origin;
-  }
-  return "https://jelita.alfareizhel.my.id";
-})();
-
-(async function () {
-  const player = GetPlayer();
-  if (!player) return;
-
-  // Ambil nomor absen dari Storyline atau fallback ke localStorage
-  let absen = Number(player.GetVar("InputAbsen"));
-  if (!absen || isNaN(absen) || absen <= 0) {
-    const saved = localStorage.getItem("savedAbsen");
-    absen = saved ? Number(saved) : 0;
-  }
-
-  if (!absen || absen <= 0) {
-    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
-    return;
-  }
-
-  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
-  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
-  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
-
-  player.SetVar("StatusSinkron", 0); // 0 = Loading
-
-  try {
-    const response = await fetch(`${API_BASE_URL}/api/save`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        absen: absen,
-        level: levelAktif,
-        score: skorLevelIni,
-        stars: bintangLevelIni
-      })
-    });
-
-    if (!response.ok) {
-      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
-      try {
-        const errData = await response.json();
-        if (errData && errData.message) errMsg = errData.message;
-      } catch (_) {}
-      throw new Error(errMsg);
-    }
-
-    const result = await response.json();
-    if (result.success && result.data) {
-      const d = result.data;
-
-      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
-      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
-      player.SetVar("SkorEasy", d.easyScore || 0);
-      player.SetVar("SkorMedium", d.mediumScore || 0);
-      player.SetVar("SkorHard", d.hardScore || 0);
-      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
-      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
-      player.SetVar("RataRataKelas", d.classAverage || 0);
-      player.SetVar("PersenBanding", d.diffPercent || 0);
-      player.SetVar("TeksPerbandingan", d.comparisonText || "");
 
       player.SetVar("StatusSinkron", 1); // 1 = Sukses
     } else {
@@ -7320,35 +7257,6 @@ const API_BASE_URL = (function () {
 
 function Script124()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script125()
-{
-  var player = GetPlayer();
-var detik = 30; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script126()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -7431,6 +7339,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script125()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script126()
+{
+  var player = GetPlayer();
+var detik = 30; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script127()
@@ -7521,35 +7458,6 @@ const API_BASE_URL = (function () {
 
 function Script128()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script129()
-{
-  var player = GetPlayer();
-var detik = 30; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script130()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -7632,6 +7540,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script129()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script130()
+{
+  var player = GetPlayer();
+var detik = 30; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script131()
@@ -7722,11 +7659,97 @@ const API_BASE_URL = (function () {
 
 function Script132()
 {
+  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
+const API_BASE_URL = (function () {
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return window.location.port === "3000"
+      ? window.location.origin
+      : "http://localhost:3000";
+  }
+  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
+    return window.location.origin;
+  }
+  return "https://jelita.alfareizhel.my.id";
+})();
+
+(async function () {
+  const player = GetPlayer();
+  if (!player) return;
+
+  // Ambil nomor absen dari Storyline atau fallback ke localStorage
+  let absen = Number(player.GetVar("InputAbsen"));
+  if (!absen || isNaN(absen) || absen <= 0) {
+    const saved = localStorage.getItem("savedAbsen");
+    absen = saved ? Number(saved) : 0;
+  }
+
+  if (!absen || absen <= 0) {
+    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
+    return;
+  }
+
+  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
+  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
+  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
+
+  player.SetVar("StatusSinkron", 0); // 0 = Loading
+
+  try {
+    const response = await fetch(`${API_BASE_URL}/api/save`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        absen: absen,
+        level: levelAktif,
+        score: skorLevelIni,
+        stars: bintangLevelIni
+      })
+    });
+
+    if (!response.ok) {
+      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
+      try {
+        const errData = await response.json();
+        if (errData && errData.message) errMsg = errData.message;
+      } catch (_) {}
+      throw new Error(errMsg);
+    }
+
+    const result = await response.json();
+    if (result.success && result.data) {
+      const d = result.data;
+
+      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
+      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
+      player.SetVar("SkorEasy", d.easyScore || 0);
+      player.SetVar("SkorMedium", d.mediumScore || 0);
+      player.SetVar("SkorHard", d.hardScore || 0);
+      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
+      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
+      player.SetVar("RataRataKelas", d.classAverage || 0);
+      player.SetVar("PersenBanding", d.diffPercent || 0);
+      player.SetVar("TeksPerbandingan", d.comparisonText || "");
+
+      player.SetVar("StatusSinkron", 1); // 1 = Sukses
+    } else {
+      throw new Error("Respon server gagal diproses");
+    }
+  } catch (error) {
+    console.error("Gagal simpan skor level:", error);
+    player.SetVar("StatusSinkron", 2); // 2 = Gagal
+  }
+})();
+
+}
+
+function Script133()
+{
   clearInterval(window.timerSoal);
 player.SetVar("WaktuSoal", 0);
 }
 
-function Script133()
+function Script134()
 {
   var player = GetPlayer();
 var detik = 30; // Samakan dengan durasi soal
@@ -7749,7 +7772,7 @@ window.timerSoal = setInterval(function() {
 }, 1000);
 }
 
-function Script134()
+function Script135()
 {
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
@@ -7827,92 +7850,6 @@ const API_BASE_URL = (function () {
         const stars = lvl < unlocked ? (d["level" + lvl + "Stars"] || 0) : 0;
         player.SetVar("BintangLevel" + lvl, stars);
       }
-
-      player.SetVar("StatusSinkron", 1); // 1 = Sukses
-    } else {
-      throw new Error("Respon server gagal diproses");
-    }
-  } catch (error) {
-    console.error("Gagal simpan skor level:", error);
-    player.SetVar("StatusSinkron", 2); // 2 = Gagal
-  }
-})();
-
-}
-
-function Script135()
-{
-  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
-const API_BASE_URL = (function () {
-  const host = window.location.hostname;
-  if (host === "localhost" || host === "127.0.0.1") {
-    return window.location.port === "3000"
-      ? window.location.origin
-      : "http://localhost:3000";
-  }
-  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
-    return window.location.origin;
-  }
-  return "https://jelita.alfareizhel.my.id";
-})();
-
-(async function () {
-  const player = GetPlayer();
-  if (!player) return;
-
-  // Ambil nomor absen dari Storyline atau fallback ke localStorage
-  let absen = Number(player.GetVar("InputAbsen"));
-  if (!absen || isNaN(absen) || absen <= 0) {
-    const saved = localStorage.getItem("savedAbsen");
-    absen = saved ? Number(saved) : 0;
-  }
-
-  if (!absen || absen <= 0) {
-    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
-    return;
-  }
-
-  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
-  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
-  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
-
-  player.SetVar("StatusSinkron", 0); // 0 = Loading
-
-  try {
-    const response = await fetch(`${API_BASE_URL}/api/save`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        absen: absen,
-        level: levelAktif,
-        score: skorLevelIni,
-        stars: bintangLevelIni
-      })
-    });
-
-    if (!response.ok) {
-      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
-      try {
-        const errData = await response.json();
-        if (errData && errData.message) errMsg = errData.message;
-      } catch (_) {}
-      throw new Error(errMsg);
-    }
-
-    const result = await response.json();
-    if (result.success && result.data) {
-      const d = result.data;
-
-      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
-      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
-      player.SetVar("SkorEasy", d.easyScore || 0);
-      player.SetVar("SkorMedium", d.mediumScore || 0);
-      player.SetVar("SkorHard", d.hardScore || 0);
-      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
-      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
-      player.SetVar("RataRataKelas", d.classAverage || 0);
-      player.SetVar("PersenBanding", d.diffPercent || 0);
-      player.SetVar("TeksPerbandingan", d.comparisonText || "");
 
       player.SetVar("StatusSinkron", 1); // 1 = Sukses
     } else {
@@ -8014,35 +7951,6 @@ const API_BASE_URL = (function () {
 
 function Script137()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script138()
-{
-  var player = GetPlayer();
-var detik = 30; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script139()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -8125,6 +8033,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script138()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script139()
+{
+  var player = GetPlayer();
+var detik = 30; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script140()
@@ -8215,35 +8152,6 @@ const API_BASE_URL = (function () {
 
 function Script141()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script142()
-{
-  var player = GetPlayer();
-var detik = 30; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script143()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -8326,6 +8234,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script142()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script143()
+{
+  var player = GetPlayer();
+var detik = 30; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script144()
@@ -8416,35 +8353,6 @@ const API_BASE_URL = (function () {
 
 function Script145()
 {
-  clearInterval(window.timerSoal);
-player.SetVar("WaktuSoal", 0);
-}
-
-function Script146()
-{
-  var player = GetPlayer();
-var detik = 30; // Samakan dengan durasi soal
-player.SetVar("WaktuSoal", detik);
-
-// Bersihkan timer lama jika masih menyangkut
-if (window.timerSoal) {
-  clearInterval(window.timerSoal);
-}
-
-// Mulai hitung mundur setiap 1 detik
-window.timerSoal = setInterval(function() {
-  detik--;
-  player.SetVar("WaktuSoal", detik);
-
-  // Jika waktu habis, hentikan hitungan
-  if (detik <= 0) {
-    clearInterval(window.timerSoal);
-  }
-}, 1000);
-}
-
-function Script147()
-{
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
   const host = window.location.hostname;
@@ -8527,6 +8435,35 @@ const API_BASE_URL = (function () {
   }
 })();
 
+}
+
+function Script146()
+{
+  clearInterval(window.timerSoal);
+player.SetVar("WaktuSoal", 0);
+}
+
+function Script147()
+{
+  var player = GetPlayer();
+var detik = 30; // Samakan dengan durasi soal
+player.SetVar("WaktuSoal", detik);
+
+// Bersihkan timer lama jika masih menyangkut
+if (window.timerSoal) {
+  clearInterval(window.timerSoal);
+}
+
+// Mulai hitung mundur setiap 1 detik
+window.timerSoal = setInterval(function() {
+  detik--;
+  player.SetVar("WaktuSoal", detik);
+
+  // Jika waktu habis, hentikan hitungan
+  if (detik <= 0) {
+    clearInterval(window.timerSoal);
+  }
+}, 1000);
 }
 
 function Script148()
@@ -8617,11 +8554,97 @@ const API_BASE_URL = (function () {
 
 function Script149()
 {
+  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
+const API_BASE_URL = (function () {
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return window.location.port === "3000"
+      ? window.location.origin
+      : "http://localhost:3000";
+  }
+  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
+    return window.location.origin;
+  }
+  return "https://jelita.alfareizhel.my.id";
+})();
+
+(async function () {
+  const player = GetPlayer();
+  if (!player) return;
+
+  // Ambil nomor absen dari Storyline atau fallback ke localStorage
+  let absen = Number(player.GetVar("InputAbsen"));
+  if (!absen || isNaN(absen) || absen <= 0) {
+    const saved = localStorage.getItem("savedAbsen");
+    absen = saved ? Number(saved) : 0;
+  }
+
+  if (!absen || absen <= 0) {
+    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
+    return;
+  }
+
+  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
+  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
+  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
+
+  player.SetVar("StatusSinkron", 0); // 0 = Loading
+
+  try {
+    const response = await fetch(`${API_BASE_URL}/api/save`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        absen: absen,
+        level: levelAktif,
+        score: skorLevelIni,
+        stars: bintangLevelIni
+      })
+    });
+
+    if (!response.ok) {
+      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
+      try {
+        const errData = await response.json();
+        if (errData && errData.message) errMsg = errData.message;
+      } catch (_) {}
+      throw new Error(errMsg);
+    }
+
+    const result = await response.json();
+    if (result.success && result.data) {
+      const d = result.data;
+
+      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
+      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
+      player.SetVar("SkorEasy", d.easyScore || 0);
+      player.SetVar("SkorMedium", d.mediumScore || 0);
+      player.SetVar("SkorHard", d.hardScore || 0);
+      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
+      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
+      player.SetVar("RataRataKelas", d.classAverage || 0);
+      player.SetVar("PersenBanding", d.diffPercent || 0);
+      player.SetVar("TeksPerbandingan", d.comparisonText || "");
+
+      player.SetVar("StatusSinkron", 1); // 1 = Sukses
+    } else {
+      throw new Error("Respon server gagal diproses");
+    }
+  } catch (error) {
+    console.error("Gagal simpan skor level:", error);
+    player.SetVar("StatusSinkron", 2); // 2 = Gagal
+  }
+})();
+
+}
+
+function Script150()
+{
   clearInterval(window.timerSoal);
 player.SetVar("WaktuSoal", 0);
 }
 
-function Script150()
+function Script151()
 {
   var player = GetPlayer();
 var detik = 30; // Samakan dengan durasi soal
@@ -8644,7 +8667,7 @@ window.timerSoal = setInterval(function() {
 }, 1000);
 }
 
-function Script151()
+function Script152()
 {
   // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
 const API_BASE_URL = (function () {
@@ -8722,92 +8745,6 @@ const API_BASE_URL = (function () {
         const stars = lvl < unlocked ? (d["level" + lvl + "Stars"] || 0) : 0;
         player.SetVar("BintangLevel" + lvl, stars);
       }
-
-      player.SetVar("StatusSinkron", 1); // 1 = Sukses
-    } else {
-      throw new Error("Respon server gagal diproses");
-    }
-  } catch (error) {
-    console.error("Gagal simpan skor level:", error);
-    player.SetVar("StatusSinkron", 2); // 2 = Gagal
-  }
-})();
-
-}
-
-function Script152()
-{
-  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
-const API_BASE_URL = (function () {
-  const host = window.location.hostname;
-  if (host === "localhost" || host === "127.0.0.1") {
-    return window.location.port === "3000"
-      ? window.location.origin
-      : "http://localhost:3000";
-  }
-  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
-    return window.location.origin;
-  }
-  return "https://jelita.alfareizhel.my.id";
-})();
-
-(async function () {
-  const player = GetPlayer();
-  if (!player) return;
-
-  // Ambil nomor absen dari Storyline atau fallback ke localStorage
-  let absen = Number(player.GetVar("InputAbsen"));
-  if (!absen || isNaN(absen) || absen <= 0) {
-    const saved = localStorage.getItem("savedAbsen");
-    absen = saved ? Number(saved) : 0;
-  }
-
-  if (!absen || absen <= 0) {
-    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
-    return;
-  }
-
-  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
-  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
-  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
-
-  player.SetVar("StatusSinkron", 0); // 0 = Loading
-
-  try {
-    const response = await fetch(`${API_BASE_URL}/api/save`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        absen: absen,
-        level: levelAktif,
-        score: skorLevelIni,
-        stars: bintangLevelIni
-      })
-    });
-
-    if (!response.ok) {
-      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
-      try {
-        const errData = await response.json();
-        if (errData && errData.message) errMsg = errData.message;
-      } catch (_) {}
-      throw new Error(errMsg);
-    }
-
-    const result = await response.json();
-    if (result.success && result.data) {
-      const d = result.data;
-
-      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
-      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
-      player.SetVar("SkorEasy", d.easyScore || 0);
-      player.SetVar("SkorMedium", d.mediumScore || 0);
-      player.SetVar("SkorHard", d.hardScore || 0);
-      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
-      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
-      player.SetVar("RataRataKelas", d.classAverage || 0);
-      player.SetVar("PersenBanding", d.diffPercent || 0);
-      player.SetVar("TeksPerbandingan", d.comparisonText || "");
 
       player.SetVar("StatusSinkron", 1); // 1 = Sukses
     } else {
@@ -8908,6 +8845,92 @@ const API_BASE_URL = (function () {
 }
 
 function Script154()
+{
+  // Deteksi host otomatis: localhost vs jelita.alfareizhel.my.id
+const API_BASE_URL = (function () {
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return window.location.port === "3000"
+      ? window.location.origin
+      : "http://localhost:3000";
+  }
+  if (host === "jelita.alfareizhel.my.id" || host.endsWith(".vercel.app")) {
+    return window.location.origin;
+  }
+  return "https://jelita.alfareizhel.my.id";
+})();
+
+(async function () {
+  const player = GetPlayer();
+  if (!player) return;
+
+  // Ambil nomor absen dari Storyline atau fallback ke localStorage
+  let absen = Number(player.GetVar("InputAbsen"));
+  if (!absen || isNaN(absen) || absen <= 0) {
+    const saved = localStorage.getItem("savedAbsen");
+    absen = saved ? Number(saved) : 0;
+  }
+
+  if (!absen || absen <= 0) {
+    console.warn("Nomor absen tidak ditemukan. Progres level tidak dapat disimpan.");
+    return;
+  }
+
+  const levelAktif = Number(player.GetVar("LevelAktif")) || 1;
+  const skorLevelIni = Number(player.GetVar("SkorLevelIni")) || 0;
+  const bintangLevelIni = Number(player.GetVar("BintangLevelIni")) || 0;
+
+  player.SetVar("StatusSinkron", 0); // 0 = Loading
+
+  try {
+    const response = await fetch(`${API_BASE_URL}/api/save`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        absen: absen,
+        level: levelAktif,
+        score: skorLevelIni,
+        stars: bintangLevelIni
+      })
+    });
+
+    if (!response.ok) {
+      let errMsg = "Gagal menyimpan skor level (HTTP " + response.status + ")";
+      try {
+        const errData = await response.json();
+        if (errData && errData.message) errMsg = errData.message;
+      } catch (_) {}
+      throw new Error(errMsg);
+    }
+
+    const result = await response.json();
+    if (result.success && result.data) {
+      const d = result.data;
+
+      // Update seluruh variabel Storyline dengan hasil kalkulasi terbaru dari server
+      player.SetVar("LevelTertinggi", d.unlockedLevel || 1);
+      player.SetVar("SkorEasy", d.easyScore || 0);
+      player.SetVar("SkorMedium", d.mediumScore || 0);
+      player.SetVar("SkorHard", d.hardScore || 0);
+      player.SetVar("TotalSkorGlobal", d.totalScore || 0);
+      player.SetVar("TotalBintangGlobal", d.totalStars || 0);
+      player.SetVar("RataRataKelas", d.classAverage || 0);
+      player.SetVar("PersenBanding", d.diffPercent || 0);
+      player.SetVar("TeksPerbandingan", d.comparisonText || "");
+
+      player.SetVar("StatusSinkron", 1); // 1 = Sukses
+    } else {
+      throw new Error("Respon server gagal diproses");
+    }
+  } catch (error) {
+    console.error("Gagal simpan skor level:", error);
+    player.SetVar("StatusSinkron", 2); // 2 = Gagal
+  }
+})();
+
+}
+
+function Script155()
 {
   clearInterval(window.timerSoal);
 player.SetVar("WaktuSoal", 0);
